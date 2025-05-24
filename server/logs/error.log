@@ -7,3 +7,118 @@
 2025-05-22 18:43:53 [[31merror[39m]: Failed to load /api/auth route:
 2025-05-22 18:49:21 [[31merror[39m]: Failed to load /api/auth route:
 2025-05-22 18:53:40 [[31merror[39m]: Failed to load /api/auth route:
+2025-05-23 20:35:28 [[31merror[39m]: Error: SyntaxError: Unexpected token ''', "'{
+    "us"... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/types/json.js:169:10)
+    at parse (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/types/json.js:86:15)
+    at /Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)
+    at invokeCallback (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:238:16)
+    at done (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+2025-05-23 20:38:00 [[31merror[39m]: Error: SyntaxError: Unexpected token '-', "-H "Conten"... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/types/json.js:169:10)
+    at parse (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/types/json.js:86:15)
+    at /Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)
+    at invokeCallback (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:238:16)
+    at done (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+2025-05-23 20:38:22 [[31merror[39m]: Error: SyntaxError: Unexpected token '"', ""Content-T"... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/types/json.js:169:10)
+    at parse (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/types/json.js:86:15)
+    at /Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)
+    at invokeCallback (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:238:16)
+    at done (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+2025-05-23 20:38:27 [[31merror[39m]: Error: SyntaxError: Unexpected token '"', ""Content-T"... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/types/json.js:169:10)
+    at parse (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/types/json.js:86:15)
+    at /Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)
+    at invokeCallback (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:238:16)
+    at done (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+2025-05-23 20:38:44 [[31merror[39m]: Error: SyntaxError: Unexpected token '"', ""Content-T"... is not valid JSON
+    at JSON.parse (<anonymous>)
+    at createStrictSyntaxError (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/types/json.js:169:10)
+    at parse (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/types/json.js:86:15)
+    at /Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)
+    at invokeCallback (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:238:16)
+    at done (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+2025-05-23 20:44:35 [[31merror[39m]: Error: SyntaxError: Expected double-quoted property name in JSON at position 92 (line 6 column 3)
+    at JSON.parse (<anonymous>)
+    at parse (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/types/json.js:92:19)
+    at /Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/body-parser/lib/read.js:128:18
+    at AsyncResource.runInAsyncScope (node:async_hooks:211:14)
+    at invokeCallback (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:238:16)
+    at done (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:518:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+2025-05-23 21:29:40 [[31merror[39m]: Error: CastError: Cast to ObjectId failed for value "Paulo" (type string) at path "_id" for model "User"
+    at SchemaObjectId.cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schema/objectId.js:251:11)
+    at SchemaType.applySetters (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schemaType.js:1255:12)
+    at SchemaType.castForQuery (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schemaType.js:1673:17)
+    at cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/cast.js:390:32)
+    at Query.cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:4999:12)
+    at Query._castConditions (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:2325:10)
+    at model.Query._findOne (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:2648:8)
+    at model.Query.exec (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:4548:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:15:23)
+2025-05-23 21:29:48 [[31merror[39m]: Error: CastError: Cast to ObjectId failed for value "Paulo" (type string) at path "_id" for model "User"
+    at SchemaObjectId.cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schema/objectId.js:251:11)
+    at SchemaType.applySetters (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schemaType.js:1255:12)
+    at SchemaType.castForQuery (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schemaType.js:1673:17)
+    at cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/cast.js:390:32)
+    at Query.cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:4999:12)
+    at Query._castConditions (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:2325:10)
+    at model.Query._findOne (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:2648:8)
+    at model.Query.exec (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:4548:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:15:23)
+2025-05-23 21:30:04 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '888b2370eac1f4ad3346116b1e8f989f',
+  content: 'c6707b',
+  tag: '4e6cf695b5ac0e7fdc1b9ac77126cf2b'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-23 21:30:08 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '76fbd3276884ba4414afee5ce2142820',
+  content: '056a3789',
+  tag: '67ab144fadc47c47d595ebf9281c25d9'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)

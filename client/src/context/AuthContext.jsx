@@ -59,10 +59,10 @@ export const AuthProvider = ({ children }) => {
     }
   };
 
-  const register = async (name, email, password) => {
+  const register = async (username, email, password) => {
     try {
       const response = await api.post('/auth/register', {
-        name,
+        username,
         email,
         password
       });
