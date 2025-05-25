@@ -3,24 +3,22 @@ const router = express.Router();
 const messageController = require('../controllers/messageController');
 const auth = require('../middleware/auth');
 
-// @route   POST api/messages
-// @desc    Send a message
-// @access  Private
+// Dërgim mesazhi
 router.post('/', auth, messageController.sendMessage);
 
-// @route   GET api/messages
-// @desc    Get all messages for current user
-// @access  Private
+// Mesazhe mes dy përdoruesve
+router.get('/with/:userId', auth, messageController.getConversation);
+
+// Merr të gjitha mesazhet e userit
 router.get('/', auth, messageController.getMessages);
 
-// @route   GET api/messages/:id
-// @desc    Get a specific message
-// @access  Private
+// Merr të gjitha mesazhet me dekriptim (duke përdorur fjalëkalimin e përdoruesit)
+router.post('/decrypted', auth, messageController.getMessagesWithDecryption);
+
+// Merr një mesazh specifik
 router.get('/:id', auth, messageController.getMessage);
 
-// @route   DELETE api/messages/:id
-// @desc    Delete a message
-// @access  Private
+// Fshi një mesazh
 router.delete('/:id', auth, messageController.deleteMessage);
 
 module.exports = router;

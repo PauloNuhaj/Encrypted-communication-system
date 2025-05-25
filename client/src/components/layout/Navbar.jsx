@@ -13,7 +13,7 @@ const Navbar = () => {
             SecureComm
           </Button>
         </Typography>
-        
+
         {user ? (
           <Box>
             <Button color="inherit" component={Link} to="/dashboard">
@@ -28,6 +28,12 @@ const Navbar = () => {
             <Button color="inherit" component={Link} to="/users">
               Users
             </Button>
+
+            {/* 🆕 Butoni për Chat */}
+            <Button color="inherit" component={Link} to="/chat">
+              Chat
+            </Button>
+
             <Button color="inherit" onClick={logout}>
               Logout
             </Button>

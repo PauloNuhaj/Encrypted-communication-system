@@ -18,14 +18,13 @@ export const AuthProvider = ({ children }) => {
       }
 
       try {
-        // Vendos token në çdo thirrje
         api.defaults.headers.common['Authorization'] = `Bearer ${token}`;
-
-        const response = await api.get('/auth/me'); // kontrollon user-in nga backend
+        const response = await api.get('/auth/me');
         setUser(response.data);
       } catch (error) {
         console.error('Auth check error:', error);
         localStorage.removeItem('token');
+        localStorage.removeItem('encryptedPrivateKey');
       } finally {
         setLoading(false);
       }
@@ -41,24 +40,35 @@ export const AuthProvider = ({ children }) => {
         password,
         mfaToken: mfaCode
       });
+  
+      const { token, user, encryptedPrivateKey } = response.data;
 
-      const { token, user } = response.data;
-
-      localStorage.setItem('token', token);
+localStorage.setItem('token', token);
+if (encryptedPrivateKey) {
+  localStorage.setItem('encryptedPrivateKey', JSON.stringify(encryptedPrivateKey));
+} else {
+  console.warn('⚠️ Nuk u mor encryptedPrivateKey nga backend');
+}
+      localStorage.setItem('privateKeyPassword', password); // opsionale, për decrypt
+  
       api.defaults.headers.common['Authorization'] = `Bearer ${token}`;
       setUser(user);
       navigate('/dashboard');
-
+  
       return { success: true };
     } catch (error) {
-      console.error('Login error:', error);
-      return {
-        success: false,
-        error: error.response?.data?.error || 'Login failed'
-      };
+      console.error('Login error object:', error);
+      console.log('Full error response:', error.response);
+  
+      const message = error.response?.data?.error || error.message || 'Login failed';
+  
+      if (message.toLowerCase().includes('mfa')) {
+        return { success: false, error: message, mfaRequired: true };
+      }
+  
+      return { success: false, error: message };
     }
   };
-
   const register = async (username, email, password) => {
     try {
       const response = await api.post('/auth/register', {
@@ -67,9 +77,13 @@ export const AuthProvider = ({ children }) => {
         password
       });
 
-      const { token, user } = response.data;
+      const { token, user, encryptedPrivateKey } = response.data;
 
       localStorage.setItem('token', token);
+      if (encryptedPrivateKey) {
+        localStorage.setItem('encryptedPrivateKey', encryptedPrivateKey);
+      }
+
       api.defaults.headers.common['Authorization'] = `Bearer ${token}`;
       setUser(user);
       navigate('/dashboard');
@@ -85,6 +99,7 @@ export const AuthProvider = ({ children }) => {
 
   const logout = () => {
     localStorage.removeItem('token');
+    localStorage.removeItem('encryptedPrivateKey');
     setUser(null);
     navigate('/login');
   };

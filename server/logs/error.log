@@ -122,3 +122,365 @@
     at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
     at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
     at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-24 19:41:49 [[31merror[39m]: Failed to load /api/auth route:
+2025-05-24 21:21:09 [[31merror[39m]: Failed to load /api/auth route:
+2025-05-24 21:35:39 [[31merror[39m]: Error: CastError: Cast to ObjectId failed for value "paulonuhaj@gmail.com" (type string) at path "_id" for model "User"
+    at SchemaObjectId.cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schema/objectId.js:251:11)
+    at SchemaType.applySetters (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schemaType.js:1255:12)
+    at SchemaType.castForQuery (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schemaType.js:1673:17)
+    at cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/cast.js:390:32)
+    at Query.cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:4999:12)
+    at Query._castConditions (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:2325:10)
+    at model.Query._findOne (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:2648:8)
+    at model.Query.exec (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:4548:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:15:23)
+2025-05-24 21:35:41 [[31merror[39m]: Error: CastError: Cast to ObjectId failed for value "paulonuhaj@gmail.com" (type string) at path "_id" for model "User"
+    at SchemaObjectId.cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schema/objectId.js:251:11)
+    at SchemaType.applySetters (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schemaType.js:1255:12)
+    at SchemaType.castForQuery (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schemaType.js:1673:17)
+    at cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/cast.js:390:32)
+    at Query.cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:4999:12)
+    at Query._castConditions (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:2325:10)
+    at model.Query._findOne (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:2648:8)
+    at model.Query.exec (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:4548:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:15:23)
+2025-05-24 21:35:41 [[31merror[39m]: Error: CastError: Cast to ObjectId failed for value "paulonuhaj@gmail.com" (type string) at path "_id" for model "User"
+    at SchemaObjectId.cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schema/objectId.js:251:11)
+    at SchemaType.applySetters (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schemaType.js:1255:12)
+    at SchemaType.castForQuery (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schemaType.js:1673:17)
+    at cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/cast.js:390:32)
+    at Query.cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:4999:12)
+    at Query._castConditions (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:2325:10)
+    at model.Query._findOne (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:2648:8)
+    at model.Query.exec (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:4548:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:15:23)
+2025-05-24 21:35:42 [[31merror[39m]: Error: CastError: Cast to ObjectId failed for value "paulonuhaj@gmail.com" (type string) at path "_id" for model "User"
+    at SchemaObjectId.cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schema/objectId.js:251:11)
+    at SchemaType.applySetters (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schemaType.js:1255:12)
+    at SchemaType.castForQuery (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/schemaType.js:1673:17)
+    at cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/cast.js:390:32)
+    at Query.cast (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:4999:12)
+    at Query._castConditions (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:2325:10)
+    at model.Query._findOne (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:2648:8)
+    at model.Query.exec (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/query.js:4548:80)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:15:23)
+2025-05-24 21:49:18 [[31merror[39m]: Unhandled Rejection: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 00721157ae682-70e2c67dd92sm5141757b3.35 - gsmtp
+    at SMTPConnection._formatError (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:1588:34)
+    at SMTPConnection.<anonymous> (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:556:26)
+    at SMTPConnection._processResponse (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:993:20)
+    at SMTPConnection._onData (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:774:14)
+    at SMTPConnection._onSocketData (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:195:44)
+    at TLSSocket.emit (node:events:518:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+2025-05-24 22:00:50 [[31merror[39m]: Unhandled Rejection: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 3f1490d57ef6-e7da0d2e612sm93801276.13 - gsmtp
+    at SMTPConnection._formatError (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:1588:34)
+    at SMTPConnection.<anonymous> (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:556:26)
+    at SMTPConnection._processResponse (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:993:20)
+    at SMTPConnection._onData (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:774:14)
+    at SMTPConnection._onSocketData (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:195:44)
+    at TLSSocket.emit (node:events:518:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+2025-05-24 22:07:00 [[31merror[39m]: Unhandled Rejection: Error: Invalid login: 535-5.7.8 Username and Password not accepted. For more information, go to
+535 5.7.8  https://support.google.com/mail/?p=BadCredentials 3f1490d57ef6-e7b7b083448sm5773090276.29 - gsmtp
+    at SMTPConnection._formatError (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:809:19)
+    at SMTPConnection._actionAUTHComplete (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:1588:34)
+    at SMTPConnection.<anonymous> (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:556:26)
+    at SMTPConnection._processResponse (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:993:20)
+    at SMTPConnection._onData (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:774:14)
+    at SMTPConnection._onSocketData (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/nodemailer/lib/smtp-connection/index.js:195:44)
+    at TLSSocket.emit (node:events:518:28)
+    at addChunk (node:internal/streams/readable:561:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:512:3)
+    at Readable.push (node:internal/streams/readable:392:5)
+2025-05-25 15:41:56 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: 'c963a0f1dabddee4ffac91f330cf54c9',
+  content: 'b2586b',
+  tag: '91914e79eccaa6b2ee93014ea08fc29b'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:42:21 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '07ba96380fd9870c995d897115a186e8',
+  content: '23ea46',
+  tag: 'ea085c41b251d2e1b690c948a81117ef'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:42:22 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: 'c4c0843a5201c82e8dcc2db6c555f969',
+  content: '65ade4',
+  tag: 'b8ecc90ea39763bbfacb68d6e50400f7'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:42:22 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: 'ab74124c32444bd079c15140194c216e',
+  content: '6634fa',
+  tag: '82ee7a97db90118934176b3a4ff2f2c5'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:42:22 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '22d2469af0e1c0be62ec0879b181b8d7',
+  content: '37ebaf',
+  tag: 'a9a965023da20db8259d302c4d829b55'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:42:23 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '2671f5335f1b5f37dbdeb2e7b58fad29',
+  content: '1bb558',
+  tag: '055dc53144f5dd4689f9db821cf76b90'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:48:42 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '2c42548d0067ed6d1f7731123bcfb432',
+  content: 'a6e993',
+  tag: '6429f32e87c52dc045dc2055e96f34fd'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:48:43 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '56f90fbfa11017e14530f776884a0e9f',
+  content: '2508c1',
+  tag: '8bee601a15b621e7c767b58ddaddd086'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:48:43 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '6da68b08fac745efdc0b9f9d4f34b1f0',
+  content: '9c2bd6',
+  tag: '1e8e19c90cb5592fe53608a04ab76b9e'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:48:43 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '7b77e237522bb7eab68f65dbb0b83b4d',
+  content: '329383',
+  tag: '083de59589af062eff1e0adac955b793'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:49:20 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: 'e66c88f82709a5766b1677d52aecfed4',
+  content: '8e617f',
+  tag: 'a0ccc9101fb0e0a4ddba5a57520f1377'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:49:21 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: 'e26a894e4e31adbe35199d287e166ffb',
+  content: 'b26d45',
+  tag: '086c4949a13064fe38b60984542c128e'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:49:21 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '3a0fb6ad655c125c7de9ebf8884f0326',
+  content: 'ee8687',
+  tag: '5259c8a8f24269de925bd2159da16b88'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:49:21 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '9ea250870e5de06c4d8a32a07c357796',
+  content: '4a1e97',
+  tag: '9287e12d4186fecf65ef036cd98759e2'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:49:22 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '1858b0ddfafcddf33245ecf86dfe23a1',
+  content: '02e1c5',
+  tag: '486dbe6d581e43613d6d66d0d91420ce'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:49:23 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '5b3728f05ba3d594ad4b92c8393bba54',
+  content: 'aa63fa',
+  tag: '343448cb52572c94f4059bb31ecf31fe'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:49:23 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '8179bfccac590f0b71be392eb1685f17',
+  content: 'c3257f',
+  tag: 'd22179b81231579dd2d86159a874b74e'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 15:50:37 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '6e673021b5b985a2529e7249b7464ff6',
+  content: '3e22',
+  tag: 'f6ac3eb939eecb01b401a79d7209bbaf'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 16:04:17 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '7c66f6d30813a9e13f2ca45733b0dbde',
+  content: 'bfa5',
+  tag: '1987640053eb1c2ce010c174f602d5e2'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 16:09:00 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: 'e962dc8f6252ba0dc9b56f694e3f9414',
+  content: 'bffd07',
+  tag: '96286cb8d63cb01344bef5b2683810a1'
+}" (type Object) at path "encryptedContent", sender: Path `sender` is required.
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:128:12)
+    at new model (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/node_modules/mongoose/lib/model.js:4813:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/messageController.js:25:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-05-25 17:43:55 [[31merror[39m]: Unhandled Rejection: RangeError: Invalid key length
+    at Cipheriv.createCipherBase (node:internal/crypto/cipher:121:19)
+    at Cipheriv.createCipherWithIV (node:internal/crypto/cipher:133:3)
+    at new Cipheriv (node:internal/crypto/cipher:234:3)
+    at Object.createCipheriv (node:crypto:143:10)
+    at CryptoService.encryptMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/services/cryptoService.js:10:27)
+    at login (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/authController.js:93:45)
+2025-05-25 17:49:45 [[31merror[39m]: Unhandled Rejection: RangeError: Invalid key length
+    at Cipheriv.createCipherBase (node:internal/crypto/cipher:121:19)
+    at Cipheriv.createCipherWithIV (node:internal/crypto/cipher:133:3)
+    at new Cipheriv (node:internal/crypto/cipher:234:3)
+    at Object.createCipheriv (node:crypto:143:10)
+    at CryptoService.encryptMessage (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/services/cryptoService.js:10:27)
+    at login (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/authController.js:93:45)
+2025-05-25 17:54:34 [[31merror[39m]: Unhandled Rejection: TypeError: crypto.createHash is not a function
+    at login (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/authController.js:93:22)
+2025-05-25 17:57:23 [[31merror[39m]: Unhandled Rejection: TypeError: crypto.createHash is not a function
+    at login (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/authController.js:93:22)
+2025-05-25 18:02:04 [[31merror[39m]: Unhandled Rejection: TypeError: crypto.createHash is not a function
+    at login (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/authController.js:93:22)

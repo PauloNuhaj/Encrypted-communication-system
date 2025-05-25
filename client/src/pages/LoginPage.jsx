@@ -16,14 +16,28 @@ const LoginPage = () => {
     e.preventDefault();
     setError('');
     
+  
+    // Nëse MFA është i kërkuar por nuk është dhënë ende
+    if (showMfa && !mfaCode) {
+      setError('Please enter MFA code.');
+      return;
+    }
+  
     const result = await login(email, password, mfaCode);
+    console.log('Login result:', result);
+  
     if (!result.success) {
       if (result.error.includes('MFA')) {
         setShowMfa(true);
+        setError('Multi-factor authentication required. Please enter the code.');
+      } else {
+        setError(result.error);
       }
-      setError(result.error);
+    } else {
+      navigate('/dashboard'); // ose ku e dërgon userin pas login-it të suksesshëm
     }
   };
+  
 
   return (
     <Container maxWidth="sm">

@@ -17,9 +17,9 @@ exports.sendMessage = async (req, res, next) => {
       return res.status(404).json({ error: 'Recipient not found' });
     }
 
-    // Generate AES key and encrypt message
+    // Gjenero çelësin AES dhe enkripto mesazhin
     const aesKey = CryptoService.generateAesKey();
-    const encryptedContent = CryptoService.encryptMessage(content, aesKey);
+    const encryptedContent = JSON.stringify(CryptoService.encryptMessage(content, aesKey));
     const encryptedAesKey = CryptoService.encryptAesKeyWithPublicKey(aesKey, recipient.publicKey);
 
     const message = new Message({
@@ -32,12 +32,37 @@ exports.sendMessage = async (req, res, next) => {
 
     await message.save();
     logger.info(`Message sent: ${message._id} from ${senderId} to ${recipientId}`);
+
     res.status(201).json({
       message: 'Message sent successfully',
-      messageId: message._id
+      messageId: message._id,
+      sender: senderId,
+      recipient: recipientId,
+      timestamp: message.createdAt,
+      content // dërgojmë plaintext-in që të shfaqet menjëherë në UI
     });
   } catch (err) {
     next(err);
+  }
+};
+
+exports.getConversation = async (req, res, next) => {
+  const userId = req.user.id;
+  const otherUserId = req.params.userId;
+
+  try {
+    const messages = await Message.find({
+      $or: [
+        { sender: userId, recipient: otherUserId },
+        { sender: otherUserId, recipient: userId }
+      ]
+    }).sort({ createdAt: 1 });
+
+    // Kthejmë mesazhet pa dekriptim për këtë version
+    res.json(messages);
+  } catch (err) {
+    console.error('Get conversation error:', err);
+    res.status(500).json({ error: 'Failed to fetch messages' });
   }
 };
 
@@ -50,68 +75,9 @@ exports.getMessages = async (req, res, next) => {
         { sender: userId },
         { recipient: userId }
       ]
-    }).populate('sender recipient', 'username email')
-      .sort('-createdAt');
+    }).sort({ createdAt: -1 });
 
-    // Decrypt messages where current user is recipient
-    const decryptedMessages = await Promise.all(
-      messages.map(async (msg) => {
-        try {
-          if (msg.recipient._id.toString() === userId.toString()) {
-            const user = await User.findById(userId);
-            const privateKey = CryptoService.decryptPrivateKey(
-              user.privateKey,
-              req.body.password
-            );
-            
-            if (!privateKey) {
-              return {
-                ...msg.toObject(),
-                content: 'Decryption failed - invalid password',
-                isDecrypted: false
-              };
-            }
-
-            const aesKey = CryptoService.decryptAesKeyWithPrivateKey(
-              msg.encryptedAesKey,
-              privateKey
-            );
-            const decryptedContent = CryptoService.decryptMessage(
-              msg.encryptedContent,
-              aesKey
-            );
-
-            // Mark as read
-            if (!msg.read) {
-              msg.read = true;
-              await msg.save();
-            }
-
-            return {
-              ...msg.toObject(),
-              content: decryptedContent,
-              isDecrypted: true
-            };
-          }
-          
-          // For sent messages, just return basic info
-          return {
-            ...msg.toObject(),
-            content: 'Encrypted message',
-            isDecrypted: false
-          };
-        } catch (decryptErr) {
-          logger.error(`Decryption error for message ${msg._id}: ${decryptErr.message}`);
-          return {
-            ...msg.toObject(),
-            content: 'Decryption failed',
-            isDecrypted: false
-          };
-        }
-      })
-    );
-
-    res.json(decryptedMessages);
+    res.json(messages);
   } catch (err) {
     next(err);
   }
@@ -128,44 +94,13 @@ exports.getMessage = async (req, res, next) => {
         { sender: userId },
         { recipient: userId }
       ]
-    }).populate('sender recipient', 'username email');
+    });
 
     if (!message) {
       return res.status(404).json({ error: 'Message not found or unauthorized' });
     }
 
-    // Decrypt if recipient
-    let decryptedContent = null;
-    if (message.recipient._id.toString() === userId.toString()) {
-      const user = await User.findById(userId);
-      const privateKey = CryptoService.decryptPrivateKey(
-        user.privateKey,
-        req.body.password
-      );
-      
-      if (privateKey) {
-        const aesKey = CryptoService.decryptAesKeyWithPrivateKey(
-          message.encryptedAesKey,
-          privateKey
-        );
-        decryptedContent = CryptoService.decryptMessage(
-          message.encryptedContent,
-          aesKey
-        );
-        
-        // Mark as read
-        if (!message.read) {
-          message.read = true;
-          await message.save();
-        }
-      }
-    }
-
-    res.json({
-      ...message.toObject(),
-      content: decryptedContent || 'Encrypted message',
-      isDecrypted: !!decryptedContent
-    });
+    res.json(message);
   } catch (err) {
     next(err);
   }
@@ -190,7 +125,48 @@ exports.deleteMessage = async (req, res, next) => {
 
     await Message.deleteOne({ _id: messageId });
     logger.info(`Message deleted: ${messageId} by user ${userId}`);
+
     res.json({ message: 'Message deleted successfully' });
+  } catch (err) {
+    next(err);
+  }
+};
+
+exports.getMessagesWithDecryption = async (req, res, next) => {
+  try {
+    const userId = req.user.id;
+    const user = await User.findById(userId);
+
+    const messages = await Message.find({
+      $or: [
+        { sender: userId },
+        { recipient: userId }
+      ]
+    }).sort({ createdAt: -1 });
+
+    const decrypted = messages.map(msg => {
+      if (msg.recipient.toString() !== userId.toString()) return msg;
+
+      try {
+        const privateKey = user.privateKey; // ose dekripto nëse është enkriptuar me fjalëkalim
+        const aesKey = CryptoService.decryptAesKeyWithPrivateKey(msg.encryptedAesKey, privateKey);
+        const decryptedContent = CryptoService.decryptMessage(JSON.parse(msg.encryptedContent), aesKey);
+
+        return {
+          ...msg.toObject(),
+          content: decryptedContent,
+          isDecrypted: true
+        };
+      } catch (err) {
+        return {
+          ...msg.toObject(),
+          content: 'Decryption failed',
+          isDecrypted: false
+        };
+      }
+    });
+
+    res.json(decrypted);
   } catch (err) {
     next(err);
   }

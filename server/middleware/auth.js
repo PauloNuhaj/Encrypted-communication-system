@@ -1,6 +1,7 @@
 const jwt = require('jsonwebtoken');
 
 module.exports = (req, res, next) => {
+  // Marrim token-in nga header Authorization
   const token = req.header('Authorization')?.replace('Bearer ', '');
 
   if (!token) {
@@ -8,10 +9,14 @@ module.exports = (req, res, next) => {
   }
 
   try {
+    // Dekodojmë token-in me çelësin sekret
     const decoded = jwt.verify(token, process.env.JWT_SECRET);
-    req.user = decoded;  // decoded contains the payload, e.g. { userId: ... }
+
+    // Vendosim ID e përdoruesit në req.user
+    req.user = { id: decoded.userId };
+
     next();
   } catch (err) {
-    res.status(401).json({ error: 'Token is not valid' });
+    return res.status(401).json({ error: 'Token is not valid' });
   }
 };

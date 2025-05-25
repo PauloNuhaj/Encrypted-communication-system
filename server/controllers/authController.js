@@ -1,23 +1,41 @@
+const crypto = require('crypto'); 
 const User = require('../models/User');
 const jwt = require('jsonwebtoken');
 const speakeasy = require('speakeasy');
+const qrcode = require('qrcode');
 const CryptoService = require('../services/cryptoService');
+const sendEmail = require('../utils/sendEmail');
 
-exports.register = async (req, res) => {
+// REGISTER
+const register = async (req, res) => {
   try {
     const { username, email, password } = req.body;
-    
-    // Check if user exists
+
     const existingUser = await User.findOne({ $or: [{ username }, { email }] });
     if (existingUser) {
       return res.status(400).json({ error: 'Username or email already exists' });
     }
 
-    // Create new user (password hashing is handled by pre-save hook)
-    const user = new User({ username, email, password });
+    const secret = speakeasy.generateSecret({ length: 20 });
+
+    const user = new User({
+      username,
+      email,
+      password,
+      mfaSecret: secret.hex
+    });
+
     await user.save();
 
-    // Generate JWT token
+    const otpauthUrl = speakeasy.otpauthURL({
+      secret: secret.ascii,
+      label: `${email}`,
+      issuer: 'SecureCommApp',
+      encoding: 'ascii'
+    });
+
+    const qrCodeDataURL = await qrcode.toDataURL(otpauthUrl);
+
     const token = jwt.sign(
       { userId: user._id, role: user.role },
       process.env.JWT_SECRET,
@@ -32,77 +50,80 @@ exports.register = async (req, res) => {
         username: user.username,
         email: user.email,
         role: user.role
+      },
+      mfa: {
+        qrCode: qrCodeDataURL,
+        manualEntry: secret.base32
       }
     });
+
   } catch (error) {
-    res.status(500).json({ error: error.message });
+    console.error('Register error:', error);
+    res.status(500).json({ error: 'Server error during registration' });
   }
 };
+// authController.js (vetëm funksioni i përditësuar login)
 
-exports.login = async (req, res) => {
-  try {
-    const { email, password, mfaToken } = req.body;
-    
-    // Find user
-    const user = await User.findOne({ email });
-    if (!user) {
-      return res.status(401).json({ error: 'Invalid credentials' });
+const login = async (req, res) => {
+  const { email, password, mfaToken } = req.body;
+
+  const user = await User.findOne({ email }).select('+privateKey');
+  if (!user) return res.status(401).json({ error: 'Invalid credentials' });
+
+  console.log('>>> privateKey:', user.privateKey);
+
+  const isMatch = await user.comparePassword(password);
+  if (!isMatch) return res.status(401).json({ error: 'Invalid credentials' });
+
+  if (user.mfa?.enabled) {
+    if (!mfaToken) {
+      const code = Math.floor(100000 + Math.random() * 900000).toString();
+      user.mfa.tempCode = code;
+      user.mfa.tempExpires = Date.now() + 5 * 60 * 1000;
+      await user.save();
+
+      await sendEmail(user.email, 'Your MFA Code', `Your MFA code is: ${code}`);
+      return res.status(403).json({ error: 'MFA code sent to your email' });
     }
 
-    // Verify password
-    const isMatch = await user.comparePassword(password);
-    if (!isMatch) {
-      return res.status(401).json({ error: 'Invalid credentials' });
+    const isExpired = Date.now() > user.mfa.tempExpires;
+    if (isExpired || user.mfa.tempCode !== mfaToken) {
+      return res.status(403).json({ error: 'Invalid or expired MFA code' });
     }
-
-    // Verify MFA token if enabled
-    if (user.mfaSecret) {
-      const verified = speakeasy.totp.verify({
-        secret: user.mfaSecret,
-        encoding: 'hex',
-        token: mfaToken,
-        window: 1
-      });
-      if (!verified) {
-        return res.status(401).json({ error: 'Invalid MFA code' });
-      }
-    }
-
-    // Generate JWT token
-    const token = jwt.sign(
-      { userId: user._id, role: user.role },
-      process.env.JWT_SECRET,
-      { expiresIn: '1h' }
-    );
-
-    // Update last login
-    user.lastLogin = new Date();
-    await user.save();
-
-    res.json({
-      message: 'Login successful',
-      token,
-      user: {
-        id: user._id,
-        username: user.username,
-        email: user.email,
-        role: user.role,
-        publicKey: user.publicKey
-      }
-    });
-  } catch (error) {
-    res.status(500).json({ error: error.message });
   }
+
+  // Enkripto private key me fjalëkalimin që përdoruesi dha në login
+  const key = crypto.createHash('sha256').update(password).digest(); // 32-byte key
+  const encryptedKeyObject = CryptoService.encryptMessage(user.privateKey, key);
+  const encryptedPrivateKey = JSON.stringify(encryptedKeyObject); // serializo për ta ruajtur si string
+
+  const token = jwt.sign({ userId: user._id }, process.env.JWT_SECRET, { expiresIn: '1h' });
+
+  res.json({
+    token,
+    user: {
+      id: user._id,
+      email: user.email
+    },
+    encryptedPrivateKey
+  });
 };
 
-exports.getCurrentUser = async (req, res) => {
-  
+// GET CURRENT USER
+const getCurrentUser = async (req, res) => {
   try {
     const user = await User.findById(req.user.userId).select('-password');
     if (!user) return res.status(404).json({ error: 'User not found' });
     res.json(user);
   } catch (err) {
-    console.error(err);
+    console.error('Get user error:', err);
     res.status(500).json({ error: 'Server error' });
   }
+};
+
+// EXPORT FUNCTIONS
+module.exports = {
+  register,
+  login,
+  getCurrentUser
 };

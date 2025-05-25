@@ -7,8 +7,13 @@ const UserSchema = new mongoose.Schema({
   email: { type: String, required: true, unique: true },
   password: { type: String, required: true },
   publicKey: { type: String },
-  privateKey: { type: String },
+  privateKey: { type: String, select: false },
   mfaSecret: { type: String },
+  mfa: {
+    enabled: { type: Boolean, default: true }, // ose false, nëse s'do aktivizuar automatikisht
+    tempCode: String,
+    tempExpires: Date
+  },
   role: { type: String, enum: ['user', 'admin'], default: 'user' },
   lastLogin: { type: Date },
   activeSessions: { type: [String], default: [] }
