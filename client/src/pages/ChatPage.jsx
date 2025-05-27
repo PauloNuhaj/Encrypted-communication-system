@@ -13,8 +13,6 @@ import api from '../utils/api';
 import { useAuth } from '../context/AuthContext';
 import { decryptPrivateKey } from '../utils/cryptoUtils';
 
-window.decryptPrivateKey = decryptPrivateKey;                  //U shtua per testim
-
 const ChatPage = () => {
   const [selectedUser, setSelectedUser] = useState(null);
   const [messages, setMessages] = useState([]);
@@ -22,10 +20,26 @@ const ChatPage = () => {
   const [privateKey, setPrivateKey] = useState(null);
   const { user } = useAuth();
 
+  const decryptMessageContent = (encryptedContent) => {
+    try {
+      const parsed = JSON.parse(encryptedContent);
+      return decryptPrivateKey(parsed, localStorage.getItem('privateKeyPassword'));
+    } catch (e) {
+      console.error('Failed to decrypt message:', e);
+      return '[Encrypted message]';
+    }
+  };
+
   const fetchMessages = async (userId) => {
     try {
       const res = await api.get(`/messages/with/${userId}`);
-      setMessages(res.data);
+      const decryptedMessages = await Promise.all(
+        res.data.map(async (msg) => {
+          const decryptedContent = msg.sender === user.id ? msg.content : await decryptMessageContent(msg.content);
+          return { ...msg, content: decryptedContent };
+        })
+      );
+      setMessages(decryptedMessages);
     } catch (err) {
       console.error('Failed to load messages:', err);
     }
@@ -55,22 +69,37 @@ const ChatPage = () => {
     }
   };
 
-  const handleSelectUser = (user) => {
+  const handleSelectUser = async (user) => {
     const encrypted = localStorage.getItem('encryptedPrivateKey');
     if (!encrypted) {
       alert('Missing encrypted private key. Please re-login.');
       return;
     }
 
-    const parsed = JSON.parse(encrypted);
+    let parsed;
+    try {
+      parsed = typeof encrypted === 'string' ? JSON.parse(encrypted) : encrypted;
+    } catch (err) {
+      alert('❌ Failed to parse encrypted key');
+      return;
+    }
+    
+    const { iv, content, tag } = parsed;
+    
+    if (typeof iv !== 'string' || typeof tag !== 'string' || typeof content !== 'string') {
+      alert('❌ Encrypted key is invalid or has missing fields. Try re-logging.');
+      console.error('Parsed encrypted key:', parsed);
+      return;
+    }
     const password = prompt('Enter your password to decrypt your private key');
-    const decryptedKey = decryptPrivateKey(parsed, password);
+    const decryptedKey = await decryptPrivateKey(parsed, password);
 
     if (!decryptedKey) {
       alert('Failed to decrypt your private key. Please try again.');
       return;
     }
 
+    localStorage.setItem('privateKeyPassword', password);
     setPrivateKey(decryptedKey);
     setSelectedUser(user);
     setMessages([]);
