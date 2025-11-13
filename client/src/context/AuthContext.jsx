@@ -1,6 +1,8 @@
 import { createContext, useContext, useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import api from '../utils/api';
+import axios from '../utils/api';
+import { pemPrivateKeyToJwk, encryptPrivateKeyBlob } from '../utils/cryptoUtils';
+import api from '../utils/api'; 
 
 const AuthContext = createContext();
 
@@ -9,20 +11,23 @@ export const AuthProvider = ({ children }) => {
   const [loading, setLoading] = useState(true);
   const navigate = useNavigate();
 
+  // Kontrollo në fillim nëse ka token valid në localStorage
   useEffect(() => {
     const checkAuth = async () => {
       const token = localStorage.getItem('token');
+      console.log('📦 token found in localStorage:', token);
+
       if (!token) {
         setLoading(false);
         return;
       }
 
       try {
-        api.defaults.headers.common['Authorization'] = `Bearer ${token}`;
-        const response = await api.get('/auth/me');
-        setUser(response.data);
-      } catch (error) {
-        console.error('Auth check error:', error);
+        axios.defaults.headers.common['Authorization'] = `Bearer ${token}`;
+        const { data } = await api.get('/auth/me');
+        setUser(data);
+      } catch (err) {
+        console.error('Auth check error:', err);
         localStorage.removeItem('token');
         localStorage.removeItem('encryptedPrivateKey');
       } finally {
@@ -33,80 +38,55 @@ export const AuthProvider = ({ children }) => {
     checkAuth();
   }, []);
 
-  const login = async (email, password, mfaCode) => {
+  // Funksioni login
+  const login = async (email, password, mfaToken = '') => {
     try {
-      const response = await api.post('/auth/login', {
+      const res = await axios.post('/auth/login', {
         email,
         password,
-        mfaToken: mfaCode
+        mfaToken,
       });
-  
-      const { token, user, encryptedPrivateKey } = response.data;
 
-localStorage.setItem('token', token);
-if (encryptedPrivateKey) {
-  localStorage.setItem('encryptedPrivateKey', JSON.stringify(encryptedPrivateKey));
-} else {
-  console.warn('⚠️ Nuk u mor encryptedPrivateKey nga backend');
-}
-      localStorage.setItem('privateKeyPassword', password); // opsionale, për decrypt
-  
-      api.defaults.headers.common['Authorization'] = `Bearer ${token}`;
-      setUser(user);
-      navigate('/dashboard');
-  
-      return { success: true };
-    } catch (error) {
-      console.error('Login error object:', error);
-      console.log('Full error response:', error.response);
-  
-      const message = error.response?.data?.error || error.message || 'Login failed';
-  
-      if (message.toLowerCase().includes('mfa')) {
-        return { success: false, error: message, mfaRequired: true };
+      const { token, user } = res.data;
+
+      if (!user?.privateKey) {
+        throw new Error('Missing private key in response');
       }
-  
-      return { success: false, error: message };
-    }
-  };
-  const register = async (username, email, password) => {
-    try {
-      const response = await api.post('/auth/register', {
-        username,
-        email,
-        password
-      });
 
-      const { token, user, encryptedPrivateKey } = response.data;
+      // konverto PEM -> JWK -> enkripto me password
+      const jwk = await pemPrivateKeyToJwk(user.privateKey);
+      const encrypted = await encryptPrivateKeyBlob(jwk, password);
 
       localStorage.setItem('token', token);
-      if (encryptedPrivateKey) {
-        localStorage.setItem('encryptedPrivateKey', encryptedPrivateKey);
-      }
+      localStorage.setItem('encryptedPrivateKey', JSON.stringify(encrypted));
 
-      api.defaults.headers.common['Authorization'] = `Bearer ${token}`;
       setUser(user);
-      navigate('/dashboard');
+      axios.defaults.headers.common['Authorization'] = `Bearer ${token}`;
 
-      return { success: true };
-    } catch (error) {
+      return { success: true, token, user };
+    } catch (err) {
+      const response = err?.response;
+      const mfaRequired = response?.data?.mfaRequired;
+      const error = response?.data?.error || 'Login failed';
+
       return {
         success: false,
-        error: error.response?.data?.error || 'Registration failed'
+        error,
+        mfaRequired: !!mfaRequired,
       };
     }
   };
 
   const logout = () => {
+    setUser(null);
     localStorage.removeItem('token');
     localStorage.removeItem('encryptedPrivateKey');
-    setUser(null);
     navigate('/login');
   };
 
   return (
-    <AuthContext.Provider value={{ user, loading, login, register, logout }}>
-      {!loading && children}
+    <AuthContext.Provider value={{ user, login, logout, loading }}>
+      {children}
     </AuthContext.Provider>
   );
 };

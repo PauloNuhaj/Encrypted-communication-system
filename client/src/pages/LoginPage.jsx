@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { Box, TextField, Button, Typography, Container, Paper } from '@mui/material';
+import { pemPrivateKeyToJwk, encryptPrivateKeyBlob } from '../utils/cryptoUtils';
 
 const LoginPage = () => {
   const [email, setEmail] = useState('');
@@ -15,29 +16,35 @@ const LoginPage = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError('');
-    
-  
-    // Nëse MFA është i kërkuar por nuk është dhënë ende
+
     if (showMfa && !mfaCode) {
       setError('Please enter MFA code.');
       return;
     }
-  
+
     const result = await login(email, password, mfaCode);
     console.log('Login result:', result);
-  
-    if (!result.success) {
-      if (result.error.includes('MFA')) {
-        setShowMfa(true);
-        setError('Multi-factor authentication required. Please enter the code.');
-      } else {
-        setError(result.error);
+
+    if (result?.user?.privateKey) {
+      try {
+        const pemKey = result.user.privateKey;
+        const jwk = await pemPrivateKeyToJwk(pemKey);
+        const encrypted = await encryptPrivateKeyBlob(jwk, password);
+        localStorage.setItem("encryptedPrivateKey", JSON.stringify(encrypted));
+        localStorage.setItem("privateKeyPassword", password);
+        localStorage.setItem("token", result.token);
+        navigate("/dashboard");
+      } catch (err) {
+        console.error("🔒 Failed to process privateKey:", err);
+        setError("Encryption error. Try again.");
       }
+    } else if (result?.mfaRequired) {
+      setShowMfa(true);
+      setError('Multi-factor authentication required. Please enter the code.');
     } else {
-      navigate('/dashboard'); // ose ku e dërgon userin pas login-it të suksesshëm
+      setError(result?.error || 'Login failed');
     }
   };
-  
 
   return (
     <Container maxWidth="sm">
@@ -48,13 +55,13 @@ const LoginPage = () => {
         <Typography variant="h5" align="center" gutterBottom>
           Login
         </Typography>
-        
+
         {error && (
           <Typography color="error" align="center" sx={{ mb: 2 }}>
             {error}
           </Typography>
         )}
-        
+
         <Box component="form" onSubmit={handleSubmit} sx={{ mt: 2 }}>
           <TextField
             label="Email"
@@ -74,7 +81,7 @@ const LoginPage = () => {
             onChange={(e) => setPassword(e.target.value)}
             required
           />
-          
+
           {showMfa && (
             <TextField
               label="MFA Code"
@@ -85,7 +92,7 @@ const LoginPage = () => {
               required
             />
           )}
-          
+
           <Button
             type="submit"
             variant="contained"
@@ -94,7 +101,7 @@ const LoginPage = () => {
           >
             Login
           </Button>
-          
+
           <Typography align="center">
             Don't have an account?{' '}
             <Button onClick={() => navigate('/register')} color="primary">

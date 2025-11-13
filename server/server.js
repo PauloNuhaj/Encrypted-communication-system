@@ -53,6 +53,10 @@ const limiter = rateLimit({
   message: 'Too many requests from this IP, please try again later.'
 });
 
+app.get('/api/auth/me-test', (req, res) => {
+  res.json({ message: 'auth me test works' });
+});
+
 app.use(limiter);
 try {
   app.use('/api/auth', require('./routes/auth'));
@@ -96,6 +100,8 @@ if (process.env.NODE_ENV === 'production') {
     res.sendFile(path.join(__dirname, '../client/dist', 'index.html'));
   });
 }
+
+
 
 // Global error handler
 app.use((err, req, res, next) => {

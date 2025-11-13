@@ -1,98 +1,58 @@
+// src/pages/DashboardPage.jsx
 import { useEffect, useState } from 'react';
 import { useAuth } from '../context/AuthContext';
-import { Box, Typography, Button, Grid, Card, CardContent } from '@mui/material';
+import { Box, Typography, Button, Card, CardContent } from '@mui/material';
 import { useNavigate } from 'react-router-dom';
 
 const DashboardPage = () => {
   const { user, logout } = useAuth();
   const navigate = useNavigate();
-  const [stats, setStats] = useState({
-    messages: 0,
-    files: 0,
-    users: 0
-  });
+  const [stats] = useState({ messages: 0, files: 0, users: 0 });
 
   useEffect(() => {
-    if (!user) {
-      navigate('/login');
-    }
+    if (!user) navigate('/login');
   }, [user, navigate]);
 
-  const handleLogout = () => {
-    logout();
-    navigate('/login');
-  };
-
   return (
-    <Box sx={{ p: 3 }}>
-      <Box sx={{ display: 'flex', justifyContent: 'space-between', mb: 4 }}>
+    <Box p={3}>
+      <Box display="flex" justifyContent="space-between" mb={4}>
         <Typography variant="h4">Dashboard</Typography>
-        <Button variant="contained" color="error" onClick={handleLogout}>
+        <Button
+          variant="contained"
+          color="error"
+          onClick={() => { logout(); navigate('/login'); }}
+        >
           Logout
         </Button>
       </Box>
-      
+
       {user && (
         <Typography variant="h6" gutterBottom>
           Welcome, {user.username} ({user.role})
         </Typography>
       )}
-      
-      <Grid container spacing={3} sx={{ mt: 2 }}>
-        <Grid item xs={12} md={4}>
-          <Card>
+
+      <Box display="flex" gap={2} flexWrap="wrap" mt={2}>
+        {[
+          { label: 'Messages', count: stats.messages, to: '/messages' },
+          { label: 'Files',    count: stats.files,    to: '/files'    },
+          { label: 'Users',    count: stats.users,    to: '/users'    },
+        ].map(({ label, count, to }) => (
+          <Card key={label} sx={{ flex: '1 1 calc(33% - 16px)', minWidth: 200 }}>
             <CardContent>
-              <Typography variant="h5" component="div">
-                Messages
-              </Typography>
-              <Typography variant="h3">{stats.messages}</Typography>
-              <Button 
-                variant="outlined" 
+              <Typography variant="h5">{label}</Typography>
+              <Typography variant="h3">{count}</Typography>
+              <Button
+                variant="outlined"
                 sx={{ mt: 2 }}
-                onClick={() => navigate('/messages')}
+                onClick={() => navigate(to)}
               >
-                View Messages
+                View {label}
               </Button>
             </CardContent>
           </Card>
-        </Grid>
-        
-        <Grid item xs={12} md={4}>
-          <Card>
-            <CardContent>
-              <Typography variant="h5" component="div">
-                Files
-              </Typography>
-              <Typography variant="h3">{stats.files}</Typography>
-              <Button 
-                variant="outlined" 
-                sx={{ mt: 2 }}
-                onClick={() => navigate('/files')}
-              >
-                View Files
-              </Button>
-            </CardContent>
-          </Card>
-        </Grid>
-        
-        <Grid item xs={12} md={4}>
-          <Card>
-            <CardContent>
-              <Typography variant="h5" component="div">
-                Users
-              </Typography>
-              <Typography variant="h3">{stats.users}</Typography>
-              <Button 
-                variant="outlined" 
-                sx={{ mt: 2 }}
-                onClick={() => navigate('/users')}
-              >
-                View Users
-              </Button>
-            </CardContent>
-          </Card>
-        </Grid>
-      </Grid>
+        ))}
+      </Box>
     </Box>
   );
 };

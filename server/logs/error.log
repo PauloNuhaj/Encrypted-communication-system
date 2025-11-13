@@ -484,3 +484,54 @@
     at login (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/authController.js:93:22)
 2025-05-25 18:02:04 [[31merror[39m]: Unhandled Rejection: TypeError: crypto.createHash is not a function
     at login (/Users/paolosmacbookpro/Desktop/secure-comm-platform/server/controllers/authController.js:93:22)
+2025-05-30 11:24:46 [[31merror[39m]: Failed to load /api/auth route:
+2025-05-30 11:25:08 [[31merror[39m]: Failed to load /api/auth route:
+2025-05-30 21:54:03 [[31merror[39m]: Failed to load /api/auth route:
+2025-05-30 21:54:03 [[31merror[39m]: Failed to load /api/users route:
+2025-05-30 21:54:03 [[31merror[39m]: Failed to load /api/files route:
+2025-05-30 21:54:03 [[31merror[39m]: Failed to load /api/messages route:
+2025-05-30 21:55:07 [[31merror[39m]: Failed to load /api/auth route:
+2025-05-30 21:55:07 [[31merror[39m]: Failed to load /api/users route:
+2025-05-30 21:55:07 [[31merror[39m]: Failed to load /api/files route:
+2025-05-30 21:55:07 [[31merror[39m]: Failed to load /api/messages route:
+2025-05-30 21:55:45 [[31merror[39m]: Failed to load /api/users route:
+2025-05-31 08:53:44 [[31merror[39m]: ❌ MongoDB connection error: querySrv ETIMEOUT _mongodb._tcp.cluster0.yqz4url.mongodb.net
+2025-05-31 08:54:02 [[31merror[39m]: ❌ MongoDB connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.yqz4url.mongodb.net
+2025-05-31 08:54:58 [[31merror[39m]: ❌ MongoDB connection error: querySrv ETIMEOUT _mongodb._tcp.cluster0.yqz4url.mongodb.net
+2025-05-31 08:55:48 [[31merror[39m]: ❌ MongoDB connection error: querySrv ETIMEOUT _mongodb._tcp.cluster0.yqz4url.mongodb.net
+2025-06-02 09:19:21 [[31merror[39m]: Error: TypeError [ERR_INVALID_ARG_TYPE]: The "data" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received an instance of Object
+    at Cipheriv.update (node:internal/crypto/cipher:168:11)
+    at CryptoService.encryptMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/services/cryptoService.js:11:28)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/controllers/messageController.js:22:59)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-06-02 09:19:52 [[31merror[39m]: Error: TypeError [ERR_INVALID_ARG_TYPE]: The "data" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received an instance of Object
+    at Cipheriv.update (node:internal/crypto/cipher:168:11)
+    at CryptoService.encryptMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/services/cryptoService.js:11:28)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/controllers/messageController.js:22:59)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-06-02 09:21:04 [[31merror[39m]: Error: TypeError [ERR_INVALID_ARG_TYPE]: The "data" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received an instance of Object
+    at Cipheriv.update (node:internal/crypto/cipher:168:11)
+    at CryptoService.encryptMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/services/cryptoService.js:11:28)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/controllers/messageController.js:22:59)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-06-02 09:26:41 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '1ec8ad28f041934b90fcd28a',
+  content: '7271666d89563ee8cd91995a7c28b70e86fa'
+}" (type Object) at path "encryptedContent"
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/node_modules/mongoose/lib/model.js:127:12)
+    at new model (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/node_modules/mongoose/lib/model.js:4807:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/controllers/messageController.js:21:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-06-02 09:29:50 [[31merror[39m]: Error: ReferenceError: content is not defined
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/controllers/messageController.js:48:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-06-02 09:30:02 [[31merror[39m]: Error: ReferenceError: content is not defined
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/controllers/messageController.js:48:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-06-02 09:34:01 [[31merror[39m]: Error: ReferenceError: content is not defined
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/controllers/messageController.js:48:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)

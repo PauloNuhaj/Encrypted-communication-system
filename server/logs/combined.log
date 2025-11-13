@@ -1311,3 +1311,1096 @@
 2025-05-27 21:00:43 [[32minfo[39m]: GET /api/users
 2025-05-27 21:00:52 [[32minfo[39m]: GET /api/users
 2025-05-27 21:00:52 [[32minfo[39m]: GET /api/users
+2025-05-27 21:46:32 [[32minfo[39m]: GET /api/auth/me
+2025-05-27 21:46:32 [[32minfo[39m]: GET /api/auth/me
+2025-05-27 21:48:29 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 22:00:34 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 22:01:10 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 22:01:17 [[32minfo[39m]: GET /api/users
+2025-05-27 22:01:17 [[32minfo[39m]: GET /api/users
+2025-05-27 22:35:45 [[32minfo[39m]: GET /api/auth/me
+2025-05-27 22:35:45 [[32minfo[39m]: GET /api/auth/me
+2025-05-27 22:35:53 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 22:36:13 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 22:36:16 [[32minfo[39m]: GET /api/users
+2025-05-27 22:36:16 [[32minfo[39m]: GET /api/users
+2025-05-27 22:36:17 [[32minfo[39m]: GET /api/messages/with/68336c85e33208efe9979a21
+2025-05-27 22:36:23 [[32minfo[39m]: POST /api/messages
+2025-05-27 22:36:23 [[32minfo[39m]: Message sent: 68362247815dd4ca19c1aea4 from 68336c85e33208efe9979a21 to 68336c85e33208efe9979a21
+2025-05-27 22:36:25 [[32minfo[39m]: POST /api/messages
+2025-05-27 22:36:25 [[32minfo[39m]: Message sent: 68362249815dd4ca19c1aea7 from 68336c85e33208efe9979a21 to 68336c85e33208efe9979a21
+2025-05-27 22:36:26 [[32minfo[39m]: GET /api/messages/with/683229c8c616d57bcd4e9846
+2025-05-27 22:36:27 [[32minfo[39m]: GET /api/messages/with/68336c85e33208efe9979a21
+2025-05-27 22:47:46 [[32minfo[39m]: GET /api/auth/me
+2025-05-27 22:47:46 [[32minfo[39m]: GET /api/auth/me
+2025-05-27 22:48:27 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 22:48:39 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 22:48:55 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 22:48:57 [[32minfo[39m]: GET /api/users
+2025-05-27 22:48:57 [[32minfo[39m]: GET /api/users
+2025-05-27 22:54:03 [[32minfo[39m]: Loaded /api/auth route
+2025-05-27 22:54:03 [[32minfo[39m]: Loaded /api/users route
+2025-05-27 22:54:03 [[32minfo[39m]: Loaded /api/files route
+2025-05-27 22:54:03 [[32minfo[39m]: Loaded /api/messages route
+2025-05-27 22:54:03 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-27 22:54:03 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-27 22:54:11 [[32minfo[39m]: GET /api/auth/me
+2025-05-27 22:54:11 [[32minfo[39m]: GET /api/auth/me
+2025-05-27 22:54:18 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 22:54:33 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 22:54:35 [[32minfo[39m]: GET /api/users
+2025-05-27 22:54:35 [[32minfo[39m]: GET /api/users
+2025-05-27 23:06:15 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 23:06:32 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 23:06:43 [[32minfo[39m]: GET /api/users
+2025-05-27 23:06:43 [[32minfo[39m]: GET /api/users
+2025-05-27 23:15:07 [[32minfo[39m]: GET /api/auth/me
+2025-05-27 23:15:07 [[32minfo[39m]: GET /api/auth/me
+2025-05-27 23:15:14 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 23:15:28 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 23:15:30 [[32minfo[39m]: GET /api/users
+2025-05-27 23:15:30 [[32minfo[39m]: GET /api/users
+2025-05-27 23:22:29 [[32minfo[39m]: GET /api/auth/me
+2025-05-27 23:22:29 [[32minfo[39m]: GET /api/auth/me
+2025-05-27 23:22:37 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 23:22:50 [[32minfo[39m]: POST /api/auth/login
+2025-05-27 23:22:52 [[32minfo[39m]: GET /api/users
+2025-05-27 23:22:52 [[32minfo[39m]: GET /api/users
+2025-05-28 09:01:09 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 09:01:09 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 09:01:19 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 09:01:33 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 09:01:39 [[32minfo[39m]: GET /api/users
+2025-05-28 09:01:39 [[32minfo[39m]: GET /api/users
+2025-05-28 09:05:44 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 09:05:44 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 09:05:51 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 09:06:02 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 09:06:04 [[32minfo[39m]: GET /api/users
+2025-05-28 09:06:04 [[32minfo[39m]: GET /api/users
+2025-05-28 09:09:18 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 09:09:18 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 09:09:28 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 09:09:40 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 09:09:42 [[32minfo[39m]: GET /api/users
+2025-05-28 09:09:42 [[32minfo[39m]: GET /api/users
+2025-05-28 09:12:15 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 09:12:15 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 09:12:22 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 09:12:39 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 09:12:41 [[32minfo[39m]: GET /api/users
+2025-05-28 09:12:41 [[32minfo[39m]: GET /api/users
+2025-05-28 09:32:29 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 09:32:29 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 09:32:36 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 09:32:50 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 09:32:54 [[32minfo[39m]: GET /api/users
+2025-05-28 09:32:54 [[32minfo[39m]: GET /api/users
+2025-05-28 09:43:37 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 09:43:37 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 09:43:44 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 09:44:04 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 09:44:09 [[32minfo[39m]: GET /api/users
+2025-05-28 09:44:09 [[32minfo[39m]: GET /api/users
+2025-05-28 09:57:07 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 09:57:07 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 09:57:17 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 09:57:29 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 09:57:32 [[32minfo[39m]: GET /api/users
+2025-05-28 09:57:32 [[32minfo[39m]: GET /api/users
+2025-05-28 10:01:35 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 10:01:35 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 10:01:44 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 10:01:54 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 10:01:58 [[32minfo[39m]: GET /api/users
+2025-05-28 10:01:58 [[32minfo[39m]: GET /api/users
+2025-05-28 10:03:47 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 10:03:58 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 10:04:00 [[32minfo[39m]: GET /api/users
+2025-05-28 10:04:01 [[32minfo[39m]: GET /api/users
+2025-05-28 10:29:19 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 10:29:19 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 10:29:26 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 10:29:38 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 10:29:40 [[32minfo[39m]: GET /api/users
+2025-05-28 10:29:40 [[32minfo[39m]: GET /api/users
+2025-05-28 10:32:03 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 10:32:03 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 10:32:10 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 10:32:35 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 10:32:45 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 10:32:47 [[32minfo[39m]: GET /api/users
+2025-05-28 10:32:47 [[32minfo[39m]: GET /api/users
+2025-05-28 10:32:51 [[32minfo[39m]: GET /api/messages
+2025-05-28 10:32:51 [[32minfo[39m]: GET /api/messages
+2025-05-28 10:32:54 [[32minfo[39m]: GET /api/files
+2025-05-28 10:32:54 [[32minfo[39m]: GET /api/files
+2025-05-28 10:35:11 [[32minfo[39m]: GET /api/files
+2025-05-28 10:35:11 [[32minfo[39m]: GET /api/files
+2025-05-28 10:35:39 [[32minfo[39m]: GET /api/messages
+2025-05-28 10:35:39 [[32minfo[39m]: GET /api/messages
+2025-05-28 10:35:42 [[32minfo[39m]: GET /api/users
+2025-05-28 10:35:42 [[32minfo[39m]: GET /api/users
+2025-05-28 10:52:32 [[32minfo[39m]: GET /api/users
+2025-05-28 10:52:32 [[32minfo[39m]: GET /api/users
+2025-05-28 10:53:02 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 10:53:02 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 10:53:14 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 10:53:27 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 10:53:29 [[32minfo[39m]: GET /api/users
+2025-05-28 10:53:29 [[32minfo[39m]: GET /api/users
+2025-05-28 15:33:08 [[32minfo[39m]: Loaded /api/auth route
+2025-05-28 15:33:08 [[32minfo[39m]: Loaded /api/users route
+2025-05-28 15:33:08 [[32minfo[39m]: Loaded /api/files route
+2025-05-28 15:33:08 [[32minfo[39m]: Loaded /api/messages route
+2025-05-28 15:33:08 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-28 15:33:08 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-28 15:33:14 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 15:33:14 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 15:33:24 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 15:33:37 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 15:33:39 [[32minfo[39m]: GET /api/users
+2025-05-28 15:33:40 [[32minfo[39m]: GET /api/users
+2025-05-28 15:33:51 [[32minfo[39m]: GET /api/messages
+2025-05-28 15:33:51 [[32minfo[39m]: GET /api/messages
+2025-05-28 15:33:53 [[32minfo[39m]: GET /api/files
+2025-05-28 15:33:53 [[32minfo[39m]: GET /api/files
+2025-05-28 15:35:04 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 15:35:17 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 15:35:19 [[32minfo[39m]: GET /api/users
+2025-05-28 15:35:20 [[32minfo[39m]: GET /api/users
+2025-05-28 15:40:06 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 15:40:06 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 15:40:40 [[32minfo[39m]: POST /api/auth/register
+2025-05-28 15:40:43 [[32minfo[39m]: GET /api/users
+2025-05-28 15:40:43 [[32minfo[39m]: GET /api/users
+2025-05-28 15:44:57 [[32minfo[39m]: POST /api/auth/register
+2025-05-28 15:45:01 [[32minfo[39m]: GET /api/users
+2025-05-28 15:45:01 [[32minfo[39m]: GET /api/users
+2025-05-28 15:48:12 [[32minfo[39m]: GET /api/files
+2025-05-28 15:48:12 [[32minfo[39m]: GET /api/files
+2025-05-28 15:48:14 [[32minfo[39m]: GET /api/users
+2025-05-28 15:48:14 [[32minfo[39m]: GET /api/users
+2025-05-28 16:21:16 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 16:21:16 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 17:03:21 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 17:03:39 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 17:03:45 [[32minfo[39m]: GET /api/users
+2025-05-28 17:03:45 [[32minfo[39m]: GET /api/users
+2025-05-28 17:04:00 [[32minfo[39m]: GET /api/messages
+2025-05-28 17:04:00 [[32minfo[39m]: GET /api/messages
+2025-05-28 17:04:35 [[32minfo[39m]: GET /api/users
+2025-05-28 17:04:35 [[32minfo[39m]: GET /api/users
+2025-05-28 17:17:31 [[32minfo[39m]: Loaded /api/auth route
+2025-05-28 17:17:31 [[32minfo[39m]: Loaded /api/users route
+2025-05-28 17:17:31 [[32minfo[39m]: Loaded /api/files route
+2025-05-28 17:17:31 [[32minfo[39m]: Loaded /api/messages route
+2025-05-28 17:17:31 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-28 17:17:33 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-28 18:32:38 [[32minfo[39m]: Loaded /api/auth route
+2025-05-28 18:32:38 [[32minfo[39m]: Loaded /api/users route
+2025-05-28 18:32:38 [[32minfo[39m]: Loaded /api/files route
+2025-05-28 18:32:38 [[32minfo[39m]: Loaded /api/messages route
+2025-05-28 18:32:38 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-28 18:32:39 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-28 18:32:43 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 18:32:44 [[32minfo[39m]: GET /api/auth/me
+2025-05-28 18:32:54 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 18:33:04 [[32minfo[39m]: POST /api/auth/login
+2025-05-28 18:33:07 [[32minfo[39m]: GET /api/users
+2025-05-28 18:33:07 [[32minfo[39m]: GET /api/users
+2025-05-29 17:20:39 [[32minfo[39m]: Loaded /api/auth route
+2025-05-29 17:20:39 [[32minfo[39m]: Loaded /api/users route
+2025-05-29 17:20:39 [[32minfo[39m]: Loaded /api/files route
+2025-05-29 17:20:39 [[32minfo[39m]: Loaded /api/messages route
+2025-05-29 17:20:39 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-29 17:20:41 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-29 17:20:52 [[32minfo[39m]: GET /api/auth/me
+2025-05-29 17:20:52 [[32minfo[39m]: GET /api/auth/me
+2025-05-29 17:21:01 [[32minfo[39m]: POST /api/auth/login
+2025-05-29 17:21:14 [[32minfo[39m]: POST /api/auth/login
+2025-05-29 17:21:44 [[32minfo[39m]: GET /api/auth/login
+2025-05-29 17:22:10 [[32minfo[39m]: GET /api/auth/login
+2025-05-29 17:22:17 [[32minfo[39m]: GET /api/users
+2025-05-29 17:22:17 [[32minfo[39m]: GET /api/users
+2025-05-29 17:35:10 [[32minfo[39m]: Loaded /api/auth route
+2025-05-29 17:35:10 [[32minfo[39m]: Loaded /api/users route
+2025-05-29 17:35:10 [[32minfo[39m]: Loaded /api/files route
+2025-05-29 17:35:10 [[32minfo[39m]: Loaded /api/messages route
+2025-05-29 17:35:10 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-29 17:35:11 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-29 17:35:14 [[32minfo[39m]: GET /api/auth/me
+2025-05-29 17:35:14 [[32minfo[39m]: GET /api/auth/me
+2025-05-29 17:35:29 [[32minfo[39m]: POST /api/auth/login
+2025-05-29 17:35:54 [[32minfo[39m]: POST /api/auth/login
+2025-05-29 17:35:57 [[32minfo[39m]: GET /api/users
+2025-05-29 17:35:57 [[32minfo[39m]: GET /api/users
+2025-05-29 18:53:05 [[32minfo[39m]: Loaded /api/auth route
+2025-05-29 18:53:05 [[32minfo[39m]: Loaded /api/users route
+2025-05-29 18:53:05 [[32minfo[39m]: Loaded /api/files route
+2025-05-29 18:53:05 [[32minfo[39m]: Loaded /api/messages route
+2025-05-29 18:53:05 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-29 18:53:05 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 10:47:38 [[32minfo[39m]: Loaded /api/auth route
+2025-05-30 10:47:38 [[32minfo[39m]: Loaded /api/users route
+2025-05-30 10:47:38 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 10:47:38 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 10:47:38 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 10:47:39 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 10:48:10 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 10:48:10 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 10:54:47 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 10:59:10 [[32minfo[39m]: POST /api/auth/register
+2025-05-30 11:24:46 [[31merror[39m]: Failed to load /api/auth route:
+2025-05-30 11:24:46 [[32minfo[39m]: Loaded /api/users route
+2025-05-30 11:24:46 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 11:24:46 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 11:24:46 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 11:24:47 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 11:25:08 [[31merror[39m]: Failed to load /api/auth route:
+2025-05-30 11:25:08 [[32minfo[39m]: Loaded /api/users route
+2025-05-30 11:25:08 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 11:25:08 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 11:25:08 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 11:25:09 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 11:27:00 [[32minfo[39m]: Loaded /api/auth route
+2025-05-30 11:27:00 [[32minfo[39m]: Loaded /api/users route
+2025-05-30 11:27:00 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 11:27:00 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 11:27:00 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 11:27:00 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 11:28:43 [[32minfo[39m]: POST /api/auth/register
+2025-05-30 11:28:48 [[32minfo[39m]: GET /api/users
+2025-05-30 11:28:48 [[32minfo[39m]: GET /api/users
+2025-05-30 11:29:01 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 11:29:12 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 11:34:14 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 11:34:27 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 11:36:33 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 11:36:49 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 11:41:41 [[32minfo[39m]: Loaded /api/auth route
+2025-05-30 11:41:41 [[32minfo[39m]: Loaded /api/users route
+2025-05-30 11:41:41 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 11:41:41 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 11:41:41 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 11:41:41 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 11:41:57 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 11:42:09 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 11:42:11 [[32minfo[39m]: GET /api/users
+2025-05-30 11:42:11 [[32minfo[39m]: GET /api/users
+2025-05-30 11:42:41 [[32minfo[39m]: POST /api/auth/register
+2025-05-30 11:42:44 [[32minfo[39m]: GET /api/users
+2025-05-30 11:42:44 [[32minfo[39m]: GET /api/users
+2025-05-30 11:50:30 [[32minfo[39m]: Loaded /api/auth route
+2025-05-30 11:50:30 [[32minfo[39m]: Loaded /api/users route
+2025-05-30 11:50:30 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 11:50:30 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 11:50:30 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 11:50:30 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 11:53:22 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 11:53:22 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 11:53:36 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 11:53:48 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 11:53:51 [[32minfo[39m]: GET /api/users
+2025-05-30 11:53:51 [[32minfo[39m]: GET /api/users
+2025-05-30 12:27:30 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 12:27:30 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 18:37:04 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 18:37:17 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 18:45:23 [[32minfo[39m]: GET /api/files
+2025-05-30 18:45:23 [[32minfo[39m]: GET /api/files
+2025-05-30 18:45:24 [[32minfo[39m]: GET /api/messages
+2025-05-30 18:45:24 [[32minfo[39m]: GET /api/messages
+2025-05-30 18:48:01 [[32minfo[39m]: GET /api/messages
+2025-05-30 18:48:01 [[32minfo[39m]: GET /api/messages
+2025-05-30 18:48:07 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 18:48:07 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 18:48:15 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 18:48:26 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 18:50:35 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 18:50:35 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 18:50:54 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 18:51:07 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 18:54:40 [[32minfo[39m]: GET /api/users
+2025-05-30 18:54:40 [[32minfo[39m]: GET /api/users
+2025-05-30 18:56:36 [[32minfo[39m]: GET /api/users
+2025-05-30 18:56:36 [[32minfo[39m]: GET /api/users
+2025-05-30 18:57:43 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 18:58:02 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 18:58:12 [[32minfo[39m]: GET /api/users
+2025-05-30 18:58:12 [[32minfo[39m]: GET /api/users
+2025-05-30 19:08:59 [[32minfo[39m]: Loaded /api/auth route
+2025-05-30 19:08:59 [[32minfo[39m]: Loaded /api/users route
+2025-05-30 19:08:59 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 19:08:59 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 19:08:59 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 19:08:59 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 19:17:42 [[32minfo[39m]: Loaded /api/auth route
+2025-05-30 19:17:42 [[32minfo[39m]: Loaded /api/users route
+2025-05-30 19:17:42 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 19:17:42 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 19:17:42 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 19:17:43 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 19:18:09 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 19:18:34 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 19:18:38 [[32minfo[39m]: GET /api/users
+2025-05-30 19:18:38 [[32minfo[39m]: GET /api/users
+2025-05-30 19:18:39 [[32minfo[39m]: GET /api/users
+2025-05-30 19:18:39 [[32minfo[39m]: GET /api/users
+2025-05-30 19:21:41 [[32minfo[39m]: GET /api/users
+2025-05-30 19:21:41 [[32minfo[39m]: GET /api/users
+2025-05-30 19:36:47 [[32minfo[39m]: Loaded /api/auth route
+2025-05-30 19:36:47 [[32minfo[39m]: Loaded /api/users route
+2025-05-30 19:36:47 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 19:36:47 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 19:36:47 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 19:36:47 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 19:36:59 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 19:37:12 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 19:37:16 [[32minfo[39m]: GET /api/users
+2025-05-30 19:37:16 [[32minfo[39m]: GET /api/users
+2025-05-30 20:30:47 [[32minfo[39m]: Loaded /api/auth route
+2025-05-30 20:30:47 [[32minfo[39m]: Loaded /api/users route
+2025-05-30 20:30:47 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 20:30:47 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 20:30:47 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 20:30:47 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 20:31:00 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 20:31:01 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 20:31:34 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 20:31:49 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 20:31:52 [[32minfo[39m]: GET /api/users
+2025-05-30 20:31:52 [[32minfo[39m]: GET /api/users
+2025-05-30 20:38:12 [[32minfo[39m]: POST /api/auth/register
+2025-05-30 20:38:19 [[32minfo[39m]: GET /api/users
+2025-05-30 20:38:19 [[32minfo[39m]: GET /api/users
+2025-05-30 20:38:52 [[32minfo[39m]: POST /api/auth/register
+2025-05-30 20:39:01 [[32minfo[39m]: GET /api/users
+2025-05-30 20:39:01 [[32minfo[39m]: GET /api/users
+2025-05-30 20:39:03 [[32minfo[39m]: GET /api/users
+2025-05-30 20:39:03 [[32minfo[39m]: GET /api/users
+2025-05-30 20:39:28 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 20:39:42 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 20:39:51 [[32minfo[39m]: GET /api/users
+2025-05-30 20:39:51 [[32minfo[39m]: GET /api/users
+2025-05-30 20:48:42 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 20:48:42 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 20:48:55 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 20:49:04 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 20:49:06 [[32minfo[39m]: GET /api/users
+2025-05-30 20:49:06 [[32minfo[39m]: GET /api/users
+2025-05-30 20:49:48 [[32minfo[39m]: POST /api/auth/register
+2025-05-30 20:49:51 [[32minfo[39m]: GET /api/users
+2025-05-30 20:49:51 [[32minfo[39m]: GET /api/users
+2025-05-30 20:49:52 [[32minfo[39m]: GET /api/users
+2025-05-30 20:49:52 [[32minfo[39m]: GET /api/users
+2025-05-30 20:52:34 [[32minfo[39m]: POST /api/auth/register
+2025-05-30 20:52:39 [[32minfo[39m]: GET /api/users
+2025-05-30 20:52:39 [[32minfo[39m]: GET /api/users
+2025-05-30 20:52:41 [[32minfo[39m]: GET /api/users
+2025-05-30 20:52:42 [[32minfo[39m]: GET /api/users
+2025-05-30 20:52:50 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 20:53:04 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 20:53:06 [[32minfo[39m]: GET /api/users
+2025-05-30 20:53:06 [[32minfo[39m]: GET /api/users
+2025-05-30 21:00:07 [[32minfo[39m]: Loaded /api/auth route
+2025-05-30 21:00:07 [[32minfo[39m]: Loaded /api/users route
+2025-05-30 21:00:07 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 21:00:07 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 21:00:07 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 21:00:07 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 21:02:06 [[32minfo[39m]: POST /api/auth/register
+2025-05-30 21:02:10 [[32minfo[39m]: GET /api/users
+2025-05-30 21:02:10 [[32minfo[39m]: GET /api/users
+2025-05-30 21:03:15 [[32minfo[39m]: POST /api/auth/register
+2025-05-30 21:03:25 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 21:03:37 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 21:03:39 [[32minfo[39m]: GET /api/users
+2025-05-30 21:03:39 [[32minfo[39m]: GET /api/users
+2025-05-30 21:04:55 [[32minfo[39m]: POST /api/auth/register
+2025-05-30 21:05:09 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 21:05:22 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 21:05:24 [[32minfo[39m]: GET /api/users
+2025-05-30 21:05:24 [[32minfo[39m]: GET /api/users
+2025-05-30 21:06:53 [[32minfo[39m]: POST /api/auth/register
+2025-05-30 21:08:31 [[32minfo[39m]: POST /api/auth/register
+2025-05-30 21:08:52 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 21:09:20 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 21:09:22 [[32minfo[39m]: GET /api/users
+2025-05-30 21:09:22 [[32minfo[39m]: GET /api/users
+2025-05-30 21:54:03 [[31merror[39m]: Failed to load /api/auth route:
+2025-05-30 21:54:03 [[31merror[39m]: Failed to load /api/users route:
+2025-05-30 21:54:03 [[31merror[39m]: Failed to load /api/files route:
+2025-05-30 21:54:03 [[31merror[39m]: Failed to load /api/messages route:
+2025-05-30 21:54:03 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 21:54:04 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 21:55:07 [[31merror[39m]: Failed to load /api/auth route:
+2025-05-30 21:55:07 [[31merror[39m]: Failed to load /api/users route:
+2025-05-30 21:55:07 [[31merror[39m]: Failed to load /api/files route:
+2025-05-30 21:55:07 [[31merror[39m]: Failed to load /api/messages route:
+2025-05-30 21:55:07 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 21:55:07 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 21:55:45 [[32minfo[39m]: Loaded /api/auth route
+2025-05-30 21:55:45 [[31merror[39m]: Failed to load /api/users route:
+2025-05-30 21:55:45 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 21:55:45 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 21:55:45 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 21:55:46 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 21:56:09 [[32minfo[39m]: Loaded /api/auth route
+2025-05-30 21:56:09 [[32minfo[39m]: Loaded /api/users route
+2025-05-30 21:56:09 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 21:56:09 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 21:56:09 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 21:56:09 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 22:08:13 [[32minfo[39m]: GET /api/users
+2025-05-30 22:08:14 [[32minfo[39m]: GET /api/users
+2025-05-30 22:14:21 [[32minfo[39m]: Loaded /api/auth route
+2025-05-30 22:14:21 [[32minfo[39m]: Loaded /api/users route
+2025-05-30 22:14:21 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 22:14:21 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 22:14:21 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 22:14:22 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 22:14:36 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 22:14:36 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 22:15:10 [[32minfo[39m]: POST /api/auth/register
+2025-05-30 22:15:44 [[32minfo[39m]: POST /api/auth/register
+2025-05-30 22:15:50 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 22:16:04 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 22:16:14 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 22:17:34 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 22:17:35 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 22:17:45 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 22:17:57 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 22:22:22 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 22:22:22 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 22:22:43 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 22:22:55 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 22:24:24 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 22:24:34 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 22:30:37 [[32minfo[39m]: Loaded /api/auth route
+2025-05-30 22:30:37 [[32minfo[39m]: Loaded /api/users route
+2025-05-30 22:30:37 [[32minfo[39m]: Loaded /api/files route
+2025-05-30 22:30:37 [[32minfo[39m]: Loaded /api/messages route
+2025-05-30 22:30:37 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-30 22:30:38 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-30 22:30:45 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 22:30:45 [[32minfo[39m]: GET /api/auth/me
+2025-05-30 22:31:10 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 22:31:23 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 22:33:04 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 22:33:17 [[32minfo[39m]: POST /api/auth/login
+2025-05-30 22:33:20 [[32minfo[39m]: GET /api/users
+2025-05-30 22:33:20 [[32minfo[39m]: GET /api/users
+2025-05-31 08:52:51 [[32minfo[39m]: Loaded /api/auth route
+2025-05-31 08:52:51 [[32minfo[39m]: Loaded /api/users route
+2025-05-31 08:52:51 [[32minfo[39m]: Loaded /api/files route
+2025-05-31 08:52:51 [[32minfo[39m]: Loaded /api/messages route
+2025-05-31 08:52:51 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-31 08:53:44 [[31merror[39m]: ❌ MongoDB connection error: querySrv ETIMEOUT _mongodb._tcp.cluster0.yqz4url.mongodb.net
+2025-05-31 08:53:44 [[32minfo[39m]: 🔁 Retrying in 5 seconds...
+2025-05-31 08:54:02 [[31merror[39m]: ❌ MongoDB connection error: querySrv ECONNREFUSED _mongodb._tcp.cluster0.yqz4url.mongodb.net
+2025-05-31 08:54:02 [[32minfo[39m]: 🔁 Retrying in 5 seconds...
+2025-05-31 08:54:58 [[31merror[39m]: ❌ MongoDB connection error: querySrv ETIMEOUT _mongodb._tcp.cluster0.yqz4url.mongodb.net
+2025-05-31 08:54:58 [[32minfo[39m]: 🔁 Retrying in 5 seconds...
+2025-05-31 08:55:28 [[32minfo[39m]: GET /api/auth/me
+2025-05-31 08:55:28 [[32minfo[39m]: GET /api/auth/me
+2025-05-31 08:55:41 [[32minfo[39m]: POST /api/auth/login
+2025-05-31 08:55:48 [[31merror[39m]: ❌ MongoDB connection error: querySrv ETIMEOUT _mongodb._tcp.cluster0.yqz4url.mongodb.net
+2025-05-31 08:55:48 [[32minfo[39m]: 🔁 Retrying in 5 seconds...
+2025-05-31 08:55:56 [[32minfo[39m]: POST /api/auth/login
+2025-05-31 08:56:19 [[32minfo[39m]: Loaded /api/auth route
+2025-05-31 08:56:19 [[32minfo[39m]: Loaded /api/users route
+2025-05-31 08:56:19 [[32minfo[39m]: Loaded /api/files route
+2025-05-31 08:56:19 [[32minfo[39m]: Loaded /api/messages route
+2025-05-31 08:56:19 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-31 08:56:21 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-31 08:56:30 [[32minfo[39m]: POST /api/auth/login
+2025-05-31 08:56:42 [[32minfo[39m]: POST /api/auth/login
+2025-05-31 08:56:50 [[32minfo[39m]: GET /api/users
+2025-05-31 08:56:50 [[32minfo[39m]: GET /api/users
+2025-05-31 08:56:53 [[32minfo[39m]: GET /api/messages/with/683a11ce4c9562362819045d
+2025-05-31 08:57:02 [[32minfo[39m]: POST /api/messages
+2025-05-31 08:57:02 [[32minfo[39m]: Message sent: 683aa83eddaa595bfe9b99bd from 683a11ce4c9562362819045d to 683a11ce4c9562362819045d
+2025-05-31 08:57:54 [[32minfo[39m]: GET /api/messages/with/683a11f04c95623628190460
+2025-05-31 08:57:59 [[32minfo[39m]: POST /api/messages
+2025-05-31 08:57:59 [[32minfo[39m]: Message sent: 683aa877ddaa595bfe9b99c1 from 683a11ce4c9562362819045d to 683a11f04c95623628190460
+2025-05-31 08:58:15 [[32minfo[39m]: POST /api/auth/login
+2025-05-31 08:58:37 [[32minfo[39m]: POST /api/auth/login
+2025-05-31 08:58:42 [[32minfo[39m]: GET /api/users
+2025-05-31 08:58:43 [[32minfo[39m]: GET /api/users
+2025-05-31 08:58:44 [[32minfo[39m]: GET /api/messages/with/683a11ce4c9562362819045d
+2025-05-31 09:03:48 [[32minfo[39m]: GET /api/messages/with/683a11ce4c9562362819045d
+2025-05-31 09:03:49 [[32minfo[39m]: GET /api/messages/with/683a11f04c95623628190460
+2025-05-31 09:03:51 [[32minfo[39m]: GET /api/messages/with/683a11f04c95623628190460
+2025-05-31 09:03:51 [[32minfo[39m]: GET /api/messages/with/683a11f04c95623628190460
+2025-05-31 09:03:52 [[32minfo[39m]: GET /api/messages/with/683a11ce4c9562362819045d
+2025-05-31 09:03:54 [[32minfo[39m]: GET /api/auth/me
+2025-05-31 09:03:54 [[32minfo[39m]: GET /api/auth/me
+2025-05-31 09:04:09 [[32minfo[39m]: POST /api/auth/login
+2025-05-31 09:04:22 [[32minfo[39m]: POST /api/auth/login
+2025-05-31 09:04:25 [[32minfo[39m]: GET /api/users
+2025-05-31 09:04:25 [[32minfo[39m]: GET /api/users
+2025-05-31 09:04:26 [[32minfo[39m]: GET /api/messages/with/683a11ce4c9562362819045d
+2025-05-31 09:04:51 [[32minfo[39m]: GET /api/auth/me
+2025-05-31 09:04:51 [[32minfo[39m]: GET /api/auth/me
+2025-05-31 09:05:01 [[32minfo[39m]: POST /api/auth/login
+2025-05-31 09:05:27 [[32minfo[39m]: POST /api/auth/login
+2025-05-31 09:05:30 [[32minfo[39m]: GET /api/users
+2025-05-31 09:05:30 [[32minfo[39m]: GET /api/users
+2025-05-31 09:05:31 [[32minfo[39m]: GET /api/messages/with/683a11ce4c9562362819045d
+2025-05-31 09:09:29 [[32minfo[39m]: Loaded /api/auth route
+2025-05-31 09:09:29 [[32minfo[39m]: Loaded /api/users route
+2025-05-31 09:09:29 [[32minfo[39m]: Loaded /api/files route
+2025-05-31 09:09:29 [[32minfo[39m]: Loaded /api/messages route
+2025-05-31 09:09:29 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-05-31 09:09:30 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-05-31 09:09:57 [[32minfo[39m]: POST /api/auth/register
+2025-05-31 09:10:13 [[32minfo[39m]: POST /api/auth/register
+2025-05-31 09:10:16 [[32minfo[39m]: GET /api/users
+2025-05-31 09:10:16 [[32minfo[39m]: GET /api/users
+2025-05-31 09:10:30 [[32minfo[39m]: POST /api/auth/login
+2025-05-31 09:10:55 [[32minfo[39m]: POST /api/auth/login
+2025-05-31 09:10:57 [[32minfo[39m]: GET /api/users
+2025-05-31 09:10:57 [[32minfo[39m]: GET /api/users
+2025-05-31 09:10:58 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-05-31 09:11:03 [[32minfo[39m]: POST /api/messages
+2025-05-31 09:11:03 [[32minfo[39m]: Message sent: 683aab8740d05a00b4673740 from 683aab5540d05a00b4673735 to 683aab4540d05a00b4673732
+2025-05-31 09:11:14 [[32minfo[39m]: POST /api/auth/login
+2025-05-31 09:11:26 [[32minfo[39m]: POST /api/auth/login
+2025-05-31 09:11:28 [[32minfo[39m]: GET /api/users
+2025-05-31 09:11:28 [[32minfo[39m]: GET /api/users
+2025-05-31 09:11:30 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-05-31 09:16:40 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-05-31 09:16:47 [[32minfo[39m]: POST /api/messages
+2025-05-31 09:16:47 [[32minfo[39m]: Message sent: 683aacdf40d05a00b467374a from 683aab4540d05a00b4673732 to 683aab4540d05a00b4673732
+2025-06-01 15:40:06 [[32minfo[39m]: Loaded /api/auth route
+2025-06-01 15:40:06 [[32minfo[39m]: Loaded /api/users route
+2025-06-01 15:40:06 [[32minfo[39m]: Loaded /api/files route
+2025-06-01 15:40:06 [[32minfo[39m]: Loaded /api/messages route
+2025-06-01 15:40:06 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-06-01 15:40:07 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-06-01 15:40:22 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 15:40:22 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 15:41:04 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 15:41:21 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 15:41:23 [[32minfo[39m]: GET /api/users
+2025-06-01 15:41:23 [[32minfo[39m]: GET /api/users
+2025-06-01 15:41:24 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 15:41:36 [[32minfo[39m]: POST /api/messages
+2025-06-01 15:41:36 [[32minfo[39m]: Message sent: 683c58909591e1c2edff85e9 from 683aab4540d05a00b4673732 to 683aab4540d05a00b4673732
+2025-06-01 15:41:37 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 15:41:42 [[32minfo[39m]: POST /api/messages
+2025-06-01 15:41:42 [[32minfo[39m]: Message sent: 683c58969591e1c2edff85ed from 683aab4540d05a00b4673732 to 683aab5540d05a00b4673735
+2025-06-01 15:41:45 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 15:41:46 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 15:41:47 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 15:41:49 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 15:42:42 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 15:42:49 [[32minfo[39m]: POST /api/messages
+2025-06-01 15:42:49 [[32minfo[39m]: Message sent: 683c58d99591e1c2edff85f5 from 683aab4540d05a00b4673732 to 683aab5540d05a00b4673735
+2025-06-01 15:42:57 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 15:43:53 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 15:44:01 [[32minfo[39m]: GET /api/users
+2025-06-01 15:44:01 [[32minfo[39m]: GET /api/users
+2025-06-01 15:44:02 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 15:44:04 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 15:49:47 [[32minfo[39m]: GET /api/users
+2025-06-01 15:49:47 [[32minfo[39m]: GET /api/users
+2025-06-01 15:51:32 [[32minfo[39m]: Loaded /api/auth route
+2025-06-01 15:51:32 [[32minfo[39m]: Loaded /api/users route
+2025-06-01 15:51:32 [[32minfo[39m]: Loaded /api/files route
+2025-06-01 15:51:32 [[32minfo[39m]: Loaded /api/messages route
+2025-06-01 15:51:32 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-06-01 15:51:33 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-06-01 15:51:46 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 15:51:47 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 15:55:43 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 15:55:55 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 15:55:58 [[32minfo[39m]: GET /api/users
+2025-06-01 15:55:58 [[32minfo[39m]: GET /api/users
+2025-06-01 15:55:59 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 15:56:00 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 15:56:08 [[32minfo[39m]: POST /api/messages
+2025-06-01 15:56:08 [[32minfo[39m]: Message sent: 683c5bf865e1970fe387e706 from 683aab4540d05a00b4673732 to 683aab5540d05a00b4673735
+2025-06-01 15:56:10 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 15:56:11 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 15:56:25 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 15:56:52 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 15:57:15 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 15:57:17 [[32minfo[39m]: GET /api/users
+2025-06-01 15:57:17 [[32minfo[39m]: GET /api/users
+2025-06-01 15:57:19 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 15:57:20 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 15:58:22 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 15:58:23 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 15:58:25 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 16:08:06 [[32minfo[39m]: Loaded /api/auth route
+2025-06-01 16:08:06 [[32minfo[39m]: Loaded /api/users route
+2025-06-01 16:08:06 [[32minfo[39m]: Loaded /api/files route
+2025-06-01 16:08:06 [[32minfo[39m]: Loaded /api/messages route
+2025-06-01 16:08:06 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-06-01 16:08:07 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-06-01 16:11:42 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:11:55 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:12:05 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:12:17 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:21:49 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 16:21:50 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 16:22:01 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:22:15 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:24:57 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:24:59 [[32minfo[39m]: GET /api/users
+2025-06-01 16:24:59 [[32minfo[39m]: GET /api/users
+2025-06-01 16:30:04 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 16:30:04 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 16:30:23 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:30:37 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:30:39 [[32minfo[39m]: GET /api/users
+2025-06-01 16:30:39 [[32minfo[39m]: GET /api/users
+2025-06-01 16:30:41 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 16:30:42 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 16:30:45 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 16:30:54 [[32minfo[39m]: POST /api/messages
+2025-06-01 16:30:54 [[32minfo[39m]: Message sent: 683c641efa39402c73eb1804 from 683aab4540d05a00b4673732 to 683aab5540d05a00b4673735
+2025-06-01 16:31:05 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:31:33 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:31:35 [[32minfo[39m]: GET /api/users
+2025-06-01 16:31:35 [[32minfo[39m]: GET /api/users
+2025-06-01 16:31:36 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 16:36:18 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 16:36:19 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 16:36:39 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:36:51 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:36:56 [[32minfo[39m]: GET /api/users
+2025-06-01 16:36:56 [[32minfo[39m]: GET /api/users
+2025-06-01 16:36:57 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 16:36:59 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 16:37:00 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 16:37:05 [[32minfo[39m]: POST /api/messages
+2025-06-01 16:37:05 [[32minfo[39m]: Message sent: 683c6591fa39402c73eb1817 from 683aab4540d05a00b4673732 to 683aab5540d05a00b4673735
+2025-06-01 16:37:09 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 16:37:09 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 16:37:15 [[32minfo[39m]: POST /api/messages
+2025-06-01 16:37:15 [[32minfo[39m]: Message sent: 683c659bfa39402c73eb181c from 683aab4540d05a00b4673732 to 683aab5540d05a00b4673735
+2025-06-01 16:37:42 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:37:59 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:38:02 [[32minfo[39m]: GET /api/users
+2025-06-01 16:38:02 [[32minfo[39m]: GET /api/users
+2025-06-01 16:38:03 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 16:49:08 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 16:49:08 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 16:49:54 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:50:07 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:50:09 [[32minfo[39m]: GET /api/users
+2025-06-01 16:50:09 [[32minfo[39m]: GET /api/users
+2025-06-01 16:50:10 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 16:50:15 [[32minfo[39m]: POST /api/messages
+2025-06-01 16:50:15 [[32minfo[39m]: Message sent: 683c68a7fa39402c73eb182d from 683aab4540d05a00b4673732 to 683aab5540d05a00b4673735
+2025-06-01 16:50:37 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:50:59 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 16:51:02 [[32minfo[39m]: GET /api/users
+2025-06-01 16:51:02 [[32minfo[39m]: GET /api/users
+2025-06-01 16:51:03 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 16:51:05 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 17:16:22 [[32minfo[39m]: Loaded /api/auth route
+2025-06-01 17:16:22 [[32minfo[39m]: Loaded /api/users route
+2025-06-01 17:16:22 [[32minfo[39m]: Loaded /api/files route
+2025-06-01 17:16:22 [[32minfo[39m]: Loaded /api/messages route
+2025-06-01 17:16:22 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-06-01 17:16:23 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-06-01 17:16:54 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 17:17:15 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 17:17:19 [[32minfo[39m]: GET /api/users
+2025-06-01 17:17:19 [[32minfo[39m]: GET /api/users
+2025-06-01 17:17:20 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 17:28:16 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 17:28:17 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 19:41:58 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 19:41:58 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 19:42:41 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 19:43:05 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 19:43:09 [[32minfo[39m]: GET /api/users
+2025-06-01 19:43:09 [[32minfo[39m]: GET /api/users
+2025-06-01 19:43:10 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 19:45:40 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 19:45:40 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 19:46:04 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 19:46:14 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 19:46:17 [[32minfo[39m]: GET /api/users
+2025-06-01 19:46:17 [[32minfo[39m]: GET /api/users
+2025-06-01 19:46:18 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 19:47:44 [[32minfo[39m]: GET /api/users
+2025-06-01 19:47:44 [[32minfo[39m]: GET /api/users
+2025-06-01 19:47:50 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 19:47:59 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 19:47:59 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 19:48:15 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 19:48:28 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 19:48:31 [[32minfo[39m]: GET /api/users
+2025-06-01 19:48:31 [[32minfo[39m]: GET /api/users
+2025-06-01 19:48:32 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 19:51:00 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 19:51:13 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 19:51:13 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 19:51:25 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 19:51:41 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 19:51:43 [[32minfo[39m]: GET /api/users
+2025-06-01 19:51:43 [[32minfo[39m]: GET /api/users
+2025-06-01 19:51:45 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 19:52:47 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 19:52:47 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 19:53:00 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 19:53:12 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 19:53:14 [[32minfo[39m]: GET /api/users
+2025-06-01 19:53:14 [[32minfo[39m]: GET /api/users
+2025-06-01 19:53:15 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 19:53:57 [[32minfo[39m]: POST /api/messages
+2025-06-01 19:53:57 [[32minfo[39m]: Message sent: 683c93b5ac284e9b9201b1b5 from 683aab4540d05a00b4673732 to 683aab5540d05a00b4673735
+2025-06-01 19:53:58 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 19:53:59 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 19:54:00 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 20:02:37 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 20:02:37 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 20:02:53 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 20:03:04 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 20:03:06 [[32minfo[39m]: GET /api/users
+2025-06-01 20:03:06 [[32minfo[39m]: GET /api/users
+2025-06-01 20:03:07 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 20:08:40 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 20:08:54 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 20:08:54 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 20:12:47 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 20:13:02 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 20:13:04 [[32minfo[39m]: GET /api/users
+2025-06-01 20:13:04 [[32minfo[39m]: GET /api/users
+2025-06-01 20:13:06 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 20:13:12 [[32minfo[39m]: POST /api/messages
+2025-06-01 20:13:16 [[32minfo[39m]: POST /api/messages
+2025-06-01 20:14:42 [[32minfo[39m]: POST /api/messages
+2025-06-01 20:14:45 [[32minfo[39m]: POST /api/messages
+2025-06-01 20:14:52 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 20:14:52 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 20:15:13 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 20:15:26 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 20:15:28 [[32minfo[39m]: GET /api/users
+2025-06-01 20:15:28 [[32minfo[39m]: GET /api/users
+2025-06-01 20:15:30 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 20:15:34 [[32minfo[39m]: POST /api/messages
+2025-06-01 20:27:32 [[32minfo[39m]: GET /api/users
+2025-06-01 20:27:33 [[32minfo[39m]: GET /api/users
+2025-06-01 20:28:30 [[32minfo[39m]: GET /api/users
+2025-06-01 20:28:31 [[32minfo[39m]: GET /api/users
+2025-06-01 20:32:12 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 20:32:15 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 20:32:18 [[32minfo[39m]: POST /api/messages
+2025-06-01 20:39:52 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 20:58:42 [[32minfo[39m]: Loaded /api/auth route
+2025-06-01 20:58:42 [[32minfo[39m]: Loaded /api/users route
+2025-06-01 20:58:42 [[32minfo[39m]: Loaded /api/files route
+2025-06-01 20:58:42 [[32minfo[39m]: Loaded /api/messages route
+2025-06-01 20:58:42 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-06-01 20:58:43 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-06-01 20:58:49 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 20:58:49 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 20:59:03 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 20:59:16 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 20:59:19 [[32minfo[39m]: GET /api/users
+2025-06-01 20:59:19 [[32minfo[39m]: GET /api/users
+2025-06-01 20:59:24 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 21:02:59 [[32minfo[39m]: GET /api/users
+2025-06-01 21:02:59 [[32minfo[39m]: GET /api/users
+2025-06-01 21:03:01 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 21:06:05 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 21:08:56 [[32minfo[39m]: POST /api/messages
+2025-06-01 21:09:00 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 21:09:03 [[32minfo[39m]: POST /api/messages
+2025-06-01 21:10:35 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 21:12:18 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 21:12:30 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 21:12:30 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 21:12:34 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 21:12:37 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 21:13:16 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 21:13:35 [[32minfo[39m]: POST /api/auth/login
+2025-06-01 21:13:37 [[32minfo[39m]: GET /api/users
+2025-06-01 21:13:37 [[32minfo[39m]: GET /api/users
+2025-06-01 21:13:38 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 21:26:16 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-01 21:26:16 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 21:26:19 [[32minfo[39m]: POST /api/messages
+2025-06-01 21:26:20 [[32minfo[39m]: POST /api/messages
+2025-06-01 21:26:21 [[32minfo[39m]: POST /api/messages
+2025-06-01 21:26:21 [[32minfo[39m]: POST /api/messages
+2025-06-01 21:26:21 [[32minfo[39m]: POST /api/messages
+2025-06-01 21:28:29 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-01 21:28:32 [[32minfo[39m]: POST /api/messages
+2025-06-01 21:28:45 [[32minfo[39m]: GET /api/auth/me
+2025-06-01 21:28:45 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 08:58:03 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 08:58:16 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 08:58:20 [[32minfo[39m]: GET /api/users
+2025-06-02 08:58:20 [[32minfo[39m]: GET /api/users
+2025-06-02 08:58:25 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 08:58:29 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:00:49 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:00:57 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 09:00:57 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 09:01:26 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:01:38 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:01:40 [[32minfo[39m]: GET /api/users
+2025-06-02 09:01:40 [[32minfo[39m]: GET /api/users
+2025-06-02 09:01:41 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 09:01:49 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:04:57 [[32minfo[39m]: GET /api/users
+2025-06-02 09:04:57 [[32minfo[39m]: GET /api/users
+2025-06-02 09:05:22 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 09:05:22 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 09:05:41 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:05:43 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:06:04 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:06:14 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:06:25 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:06:28 [[32minfo[39m]: GET /api/users
+2025-06-02 09:06:28 [[32minfo[39m]: GET /api/users
+2025-06-02 09:06:29 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 09:06:30 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-02 09:06:31 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 09:06:35 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:06:36 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:11:04 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 09:11:04 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 09:13:23 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:13:33 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:13:37 [[32minfo[39m]: GET /api/users
+2025-06-02 09:13:37 [[32minfo[39m]: GET /api/users
+2025-06-02 09:13:39 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 09:13:42 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:19:20 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:19:21 [[31merror[39m]: Error: TypeError [ERR_INVALID_ARG_TYPE]: The "data" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received an instance of Object
+    at Cipheriv.update (node:internal/crypto/cipher:168:11)
+    at CryptoService.encryptMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/services/cryptoService.js:11:28)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/controllers/messageController.js:22:59)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-06-02 09:19:52 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:19:52 [[31merror[39m]: Error: TypeError [ERR_INVALID_ARG_TYPE]: The "data" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received an instance of Object
+    at Cipheriv.update (node:internal/crypto/cipher:168:11)
+    at CryptoService.encryptMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/services/cryptoService.js:11:28)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/controllers/messageController.js:22:59)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-06-02 09:21:04 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:21:04 [[31merror[39m]: Error: TypeError [ERR_INVALID_ARG_TYPE]: The "data" argument must be of type string or an instance of Buffer, TypedArray, or DataView. Received an instance of Object
+    at Cipheriv.update (node:internal/crypto/cipher:168:11)
+    at CryptoService.encryptMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/services/cryptoService.js:11:28)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/controllers/messageController.js:22:59)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-06-02 09:23:15 [[32minfo[39m]: Loaded /api/auth route
+2025-06-02 09:23:15 [[32minfo[39m]: Loaded /api/users route
+2025-06-02 09:23:15 [[32minfo[39m]: Loaded /api/files route
+2025-06-02 09:23:15 [[32minfo[39m]: Loaded /api/messages route
+2025-06-02 09:23:15 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-06-02 09:23:16 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-06-02 09:23:25 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 09:23:25 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 09:23:46 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:23:56 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:24:00 [[32minfo[39m]: GET /api/users
+2025-06-02 09:24:00 [[32minfo[39m]: GET /api/users
+2025-06-02 09:24:02 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 09:24:04 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:26:13 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:26:39 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 09:26:41 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:26:41 [[31merror[39m]: Error: ValidationError: Message validation failed: encryptedContent: Cast to string failed for value "{
+  iv: '1ec8ad28f041934b90fcd28a',
+  content: '7271666d89563ee8cd91995a7c28b70e86fa'
+}" (type Object) at path "encryptedContent"
+    at Document.invalidate (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/node_modules/mongoose/lib/document.js:3343:32)
+    at model.$set (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/node_modules/mongoose/lib/document.js:1480:12)
+    at model.$set (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/node_modules/mongoose/lib/document.js:1132:16)
+    at model.Document (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/node_modules/mongoose/lib/document.js:178:12)
+    at model.Model (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/node_modules/mongoose/lib/model.js:127:12)
+    at new model (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/node_modules/mongoose/lib/model.js:4807:15)
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/controllers/messageController.js:21:21)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-06-02 09:29:49 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:29:50 [[32minfo[39m]: Message sent: 683d52ee93753c9e221198c2 from 683aab4540d05a00b4673732 to 683aab5540d05a00b4673735
+2025-06-02 09:29:50 [[31merror[39m]: Error: ReferenceError: content is not defined
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/controllers/messageController.js:48:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-06-02 09:30:02 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:30:02 [[32minfo[39m]: Message sent: 683d52fa93753c9e221198c6 from 683aab4540d05a00b4673732 to 683aab5540d05a00b4673735
+2025-06-02 09:30:02 [[31merror[39m]: Error: ReferenceError: content is not defined
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/controllers/messageController.js:48:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-06-02 09:30:31 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:30:57 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:30:59 [[32minfo[39m]: GET /api/users
+2025-06-02 09:30:59 [[32minfo[39m]: GET /api/users
+2025-06-02 09:31:00 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-02 09:33:49 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-02 09:33:52 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 09:33:53 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-02 09:34:01 [[32minfo[39m]: POST /api/messages
+2025-06-02 09:34:01 [[32minfo[39m]: Message sent: 683d53e993753c9e221198d3 from 683aab5540d05a00b4673735 to 683aab4540d05a00b4673732
+2025-06-02 09:34:01 [[31merror[39m]: Error: ReferenceError: content is not defined
+    at exports.sendMessage (/Users/paolosmacbookpro/Desktop/versioni i fudit /secure_comm_project_decryption_fixed/server/controllers/messageController.js:48:7)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+2025-06-02 09:34:20 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:34:33 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:34:35 [[32minfo[39m]: GET /api/users
+2025-06-02 09:34:35 [[32minfo[39m]: GET /api/users
+2025-06-02 09:34:36 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 09:43:50 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 09:43:51 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-02 09:43:52 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 09:54:52 [[32minfo[39m]: GET /api/users
+2025-06-02 09:54:52 [[32minfo[39m]: GET /api/users
+2025-06-02 09:55:09 [[32minfo[39m]: GET /api/users
+2025-06-02 09:55:09 [[32minfo[39m]: GET /api/users
+2025-06-02 09:55:19 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 09:55:19 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 09:55:36 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:55:50 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 09:55:52 [[32minfo[39m]: GET /api/users
+2025-06-02 09:55:52 [[32minfo[39m]: GET /api/users
+2025-06-02 09:55:53 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 09:55:57 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-02 09:55:58 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 09:56:13 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 09:56:13 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 10:06:18 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 10:06:38 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 10:06:43 [[32minfo[39m]: GET /api/users
+2025-06-02 10:06:43 [[32minfo[39m]: GET /api/users
+2025-06-02 10:06:44 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 10:06:49 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 10:06:49 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 10:13:54 [[32minfo[39m]: GET /api/auth/me-test
+2025-06-02 10:15:39 [[32minfo[39m]: GET /api/auth/me-test
+2025-06-02 10:15:40 [[32minfo[39m]: GET /api/auth/me-test
+2025-06-02 10:16:07 [[32minfo[39m]: Loaded /api/auth route
+2025-06-02 10:16:07 [[32minfo[39m]: Loaded /api/users route
+2025-06-02 10:16:07 [[32minfo[39m]: Loaded /api/files route
+2025-06-02 10:16:07 [[32minfo[39m]: Loaded /api/messages route
+2025-06-02 10:16:07 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-06-02 10:16:08 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-06-02 10:17:11 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 10:17:11 [[32minfo[39m]: GET /favicon.ico
+2025-06-02 10:20:02 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 10:20:13 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 10:20:41 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 10:24:06 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 10:24:06 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:05:01 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:05:16 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 17:05:28 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 17:05:57 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:10:17 [[32minfo[39m]: Loaded /api/auth route
+2025-06-02 17:10:17 [[32minfo[39m]: Loaded /api/users route
+2025-06-02 17:10:17 [[32minfo[39m]: Loaded /api/files route
+2025-06-02 17:10:17 [[32minfo[39m]: Loaded /api/messages route
+2025-06-02 17:10:17 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-06-02 17:10:18 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-06-02 17:10:28 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:10:28 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:10:38 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:10:50 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:10:50 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:12:48 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:12:48 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:22:31 [[32minfo[39m]: GET /api/users
+2025-06-02 17:22:31 [[32minfo[39m]: GET /api/users
+2025-06-02 17:22:31 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 17:22:35 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:23:02 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 17:23:31 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 17:23:34 [[32minfo[39m]: GET /api/users
+2025-06-02 17:23:34 [[32minfo[39m]: GET /api/users
+2025-06-02 17:23:34 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-02 17:24:47 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 17:24:48 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-02 17:24:56 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:25:00 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:25:33 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 17:25:44 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 17:25:47 [[32minfo[39m]: GET /api/users
+2025-06-02 17:25:47 [[32minfo[39m]: GET /api/users
+2025-06-02 17:25:48 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 17:28:03 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-02 17:28:03 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 17:30:36 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 17:30:48 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:30:48 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:30:48 [[32minfo[39m]: GET /api/users
+2025-06-02 17:30:48 [[32minfo[39m]: GET /api/users
+2025-06-02 17:30:50 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 17:36:19 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:36:19 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:36:20 [[32minfo[39m]: GET /api/users
+2025-06-02 17:36:20 [[32minfo[39m]: GET /api/users
+2025-06-02 17:36:21 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 17:38:24 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:38:24 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:38:24 [[32minfo[39m]: GET /api/users
+2025-06-02 17:38:25 [[32minfo[39m]: GET /api/users
+2025-06-02 17:38:26 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 17:38:43 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 17:38:53 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 17:38:55 [[32minfo[39m]: GET /api/users
+2025-06-02 17:38:55 [[32minfo[39m]: GET /api/users
+2025-06-02 17:38:56 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 17:42:00 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:42:14 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:42:31 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 17:42:50 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 17:42:52 [[32minfo[39m]: GET /api/users
+2025-06-02 17:42:52 [[32minfo[39m]: GET /api/users
+2025-06-02 17:42:53 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-02 17:43:31 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:43:31 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:43:31 [[32minfo[39m]: GET /api/users
+2025-06-02 17:43:31 [[32minfo[39m]: GET /api/users
+2025-06-02 17:43:33 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 17:43:34 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-02 17:44:54 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:44:54 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:44:54 [[32minfo[39m]: GET /api/users
+2025-06-02 17:44:54 [[32minfo[39m]: GET /api/users
+2025-06-02 17:44:56 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-02 17:45:01 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:45:03 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:45:04 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:45:05 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:45:06 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:45:06 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:47:27 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 17:47:37 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 17:47:42 [[32minfo[39m]: GET /api/users
+2025-06-02 17:47:42 [[32minfo[39m]: GET /api/users
+2025-06-02 17:47:43 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732
+2025-06-02 17:47:44 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 17:47:49 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:47:50 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:47:50 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:47:50 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:47:51 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:47:52 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:48:36 [[32minfo[39m]: Loaded /api/auth route
+2025-06-02 17:48:36 [[32minfo[39m]: Loaded /api/users route
+2025-06-02 17:48:36 [[32minfo[39m]: Loaded /api/files route
+2025-06-02 17:48:36 [[32minfo[39m]: Loaded /api/messages route
+2025-06-02 17:48:36 [[32minfo[39m]: 🚀 Server running on port 5001
+2025-06-02 17:48:37 [[32minfo[39m]: ✅ Connected to MongoDB
+2025-06-02 17:49:57 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:49:58 [[32minfo[39m]: GET /api/auth/me
+2025-06-02 17:49:58 [[32minfo[39m]: GET /api/users
+2025-06-02 17:49:58 [[32minfo[39m]: GET /api/users
+2025-06-02 17:49:59 [[32minfo[39m]: GET /api/messages/with/683aab5540d05a00b4673735
+2025-06-02 17:50:03 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:50:05 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:50:33 [[32minfo[39m]: POST /api/messages
+2025-06-02 17:50:50 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 17:51:14 [[32minfo[39m]: POST /api/auth/login
+2025-06-02 17:51:16 [[32minfo[39m]: GET /api/users
+2025-06-02 17:51:16 [[32minfo[39m]: GET /api/users
+2025-06-02 17:51:17 [[32minfo[39m]: GET /api/messages/with/683aab4540d05a00b4673732

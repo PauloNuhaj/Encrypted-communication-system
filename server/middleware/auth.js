@@ -11,9 +11,11 @@ module.exports = (req, res, next) => {
   try {
     // Dekodojmë token-in me çelësin sekret
     const decoded = jwt.verify(token, process.env.JWT_SECRET);
+    console.log('🧪 decoded token:', decoded);
 
     // Vendosim ID e përdoruesit në req.user
     req.user = { id: decoded.userId };
+    
 
     next();
   } catch (err) {

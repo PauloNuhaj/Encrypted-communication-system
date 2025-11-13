@@ -5,22 +5,17 @@ const logger = require('../utils/logger');
 
 exports.sendMessage = async (req, res, next) => {
   try {
-    const { recipientId, content, ttl } = req.body;
+    const { recipientId, encryptedContent, encryptedAesKey, ttl } = req.body;
     const senderId = req.user.id;
 
-    if (!content || !recipientId) {
-      return res.status(400).json({ error: 'Recipient and content are required' });
+    if (!recipientId || !encryptedContent || !encryptedAesKey) {
+      return res.status(400).json({ error: 'Missing required fields' });
     }
 
     const recipient = await User.findById(recipientId);
     if (!recipient) {
       return res.status(404).json({ error: 'Recipient not found' });
     }
-
-    // Gjenero çelësin AES dhe enkripto mesazhin
-    const aesKey = CryptoService.generateAesKey();
-    const encryptedContent = JSON.stringify(CryptoService.encryptMessage(content, aesKey));
-    const encryptedAesKey = CryptoService.encryptAesKeyWithPublicKey(aesKey, recipient.publicKey);
 
     const message = new Message({
       sender: senderId,
@@ -31,17 +26,16 @@ exports.sendMessage = async (req, res, next) => {
     });
 
     await message.save();
-    logger.info(`Message sent: ${message._id} from ${senderId} to ${recipientId}`);
 
     res.status(201).json({
       message: 'Message sent successfully',
       messageId: message._id,
       sender: senderId,
       recipient: recipientId,
-      timestamp: message.createdAt,
-      content // dërgojmë plaintext-in që të shfaqet menjëherë në UI
+      timestamp: message.createdAt
     });
   } catch (err) {
+    console.error('❌ sendMessage error:', err);
     next(err);
   }
 };
