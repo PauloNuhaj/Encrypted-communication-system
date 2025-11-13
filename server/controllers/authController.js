@@ -1,7 +1,6 @@
 const crypto = require('crypto');
 const jwt = require('jsonwebtoken');
 const speakeasy = require('speakeasy');
-const qrcode = require('qrcode');
 const User = require('../models/User');
 const CryptoService = require('../services/cryptoService');
 const sendEmail = require('../utils/sendEmail');
@@ -11,16 +10,13 @@ const register = async (req, res) => {
   try {
     const { username, email, password } = req.body;
 
-    // Kontrollo nese ekziston user-i
     const existingUser = await User.findOne({ $or: [{ username }, { email }] });
     if (existingUser) {
       return res.status(400).json({ error: 'Username or email already exists' });
     }
 
-    // MFA Secret
     const secret = speakeasy.generateSecret({ length: 20 });
 
-    // Krijo User-in (pre-save hook do krijoje edhe celesat RSA)
     const user = new User({
       username,
       email,
@@ -29,14 +25,13 @@ const register = async (req, res) => {
     });
     await user.save();
 
-    // Gjenero token JWT
+   
     const token = jwt.sign(
-      { userId: user._id, role: user.role },
+      { userId: user.id, role: user.role },
       process.env.JWT_SECRET,
       { expiresIn: '1h' }
     );
 
-    // Përgjigja
     res.status(201).json({
       message: 'User registered successfully',
       token,
@@ -83,7 +78,7 @@ const login = async (req, res) => {
       }
     }
 
-    const token = jwt.sign({ userId: user._id }, process.env.JWT_SECRET, { expiresIn: '1h' });
+    const token = jwt.sign({ userId: user.id }, process.env.JWT_SECRET, { expiresIn: '1h' });
 
     res.json({
       token,
@@ -92,7 +87,8 @@ const login = async (req, res) => {
         email: user.email,
         username: user.username,
         role: user.role,
-        privateKey: user.privateKey // Dërgohet plaintext, frontend e konverton dhe enkripton
+        privateKey: user.privateKey,
+        publicKey: user.publicKey 
       }
     });
 
@@ -114,7 +110,8 @@ const getCurrentUser = async (req, res) => {
       username: user.username,
       email: user.email,
       role: user.role,
-      privateKey: user.privateKey
+      privateKey: user.privateKey,
+      publicKey: user.publicKey
     });
   } catch (err) {
     console.error('Get user error:', err);

@@ -101,10 +101,7 @@ export async function decryptMessageAES(encryptedContent, aesKey) {
     combinedData.set(ciphertext);
     combinedData.set(tag, ciphertext.length);
 
-    console.log("🔐 IV:", iv);
-    console.log("🔐 Ciphertext:", ciphertext);
-    console.log("🔐 Tag:", tag);
-    console.log("🔐 Combined (ciphertext + tag):", combinedData);
+
 
     const decrypted = await window.crypto.subtle.decrypt(
       {
@@ -136,4 +133,41 @@ export async function pemPrivateKeyToJwk(pem) {
   const binaryDer = Uint8Array.from(atob(base64), c => c.charCodeAt(0));
   const key = await window.crypto.subtle.importKey('pkcs8', binaryDer.buffer, { name: 'RSA-OAEP', hash: 'SHA-256' }, true, ['decrypt']);
   return await window.crypto.subtle.exportKey('jwk', key);
+}
+
+// Encrypt AES key with RSA public key
+
+
+export async function encryptAESKeyWithRSA(publicKey, aesKeyBuffer) {
+  return await window.crypto.subtle.encrypt(
+    { name: 'RSA-OAEP' },
+    publicKey,
+    aesKeyBuffer
+  );
+}
+
+// Generate AES key
+export async function generateAESKey() {
+  return await window.crypto.subtle.generateKey(
+    { name: 'AES-GCM', length: 256 },
+    true,
+    ['encrypt', 'decrypt']
+  );
+}
+
+// Export AES key as raw buffer
+export async function exportAESKeyRaw(key) {
+  return await window.crypto.subtle.exportKey('raw', key);
+}
+
+
+// Encrypt file data using AES-GCM
+export async function encryptFileWithAES(aesKey, fileBuffer) {
+  const iv = window.crypto.getRandomValues(new Uint8Array(12));
+  const encryptedData = await window.crypto.subtle.encrypt(
+    { name: 'AES-GCM', iv },
+    aesKey,
+    fileBuffer
+  );
+  return { encryptedData, iv };
 }

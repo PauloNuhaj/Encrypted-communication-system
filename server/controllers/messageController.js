@@ -5,27 +5,38 @@ const logger = require('../utils/logger');
 
 exports.sendMessage = async (req, res, next) => {
   try {
-    const { recipientId, encryptedContent, encryptedAesKey, ttl } = req.body;
+    console.log("💬 Backend pranon:", req.body);
+    const { recipientId, encryptedContent, encryptedAesKeyForRecipient, encryptedAesKeyForSender, ttl, type, fileId, filename } = req.body;
     const senderId = req.user.id;
 
-    if (!recipientId || !encryptedContent || !encryptedAesKey) {
-      return res.status(400).json({ error: 'Missing required fields' });
+    if (!recipientId) return res.status(400).json({ error: 'Missing recipientId' });
+    if (type === 'text' && (!encryptedContent || !encryptedAesKeyForRecipient || !encryptedAesKeyForSender)) {
+      return res.status(400).json({ error: 'Missing encryptedContent or AES keys' });
     }
 
-    const recipient = await User.findById(recipientId);
-    if (!recipient) {
-      return res.status(404).json({ error: 'Recipient not found' });
-    }
-
-    const message = new Message({
+    const messageData = {
       sender: senderId,
       recipient: recipientId,
+      type: type || 'text',
       encryptedContent,
-      encryptedAesKey,
-      expiresAt: ttl ? new Date(Date.now() + ttl * 1000) : null
-    });
+      encryptedAesKeyForRecipient,
+      encryptedAesKeyForSender,
+      expiresAt: ttl ? new Date(Date.now() + ttl * 1000) : null,
+      read: false
+    };
 
+    if (type === 'file') {
+      if (!fileId || !filename || !encryptedAesKeyForRecipient || !encryptedAesKeyForSender) {
+        return res.status(400).json({ error: 'Missing file data or AES keys for file' });
+      }
+      messageData.fileId = fileId;
+      messageData.filename = filename;
+    }
+    console.log("💾 Po ruhet në MongoDB:", messageData);
+
+    const message = new Message(messageData);
     await message.save();
+    console.log("✅ Mesazh i ruajtur:", message);
 
     res.status(201).json({
       message: 'Message sent successfully',
@@ -39,7 +50,6 @@ exports.sendMessage = async (req, res, next) => {
     next(err);
   }
 };
-
 exports.getConversation = async (req, res, next) => {
   const userId = req.user.id;
   const otherUserId = req.params.userId;
@@ -52,7 +62,6 @@ exports.getConversation = async (req, res, next) => {
       ]
     }).sort({ createdAt: 1 });
 
-    // Kthejmë mesazhet pa dekriptim për këtë version
     res.json(messages);
   } catch (err) {
     console.error('Get conversation error:', err);
@@ -142,7 +151,7 @@ exports.getMessagesWithDecryption = async (req, res, next) => {
       if (msg.recipient.toString() !== userId.toString()) return msg;
 
       try {
-        const privateKey = user.privateKey; // ose dekripto nëse është enkriptuar me fjalëkalim
+        const privateKey = user.privateKey;
         const aesKey = CryptoService.decryptAesKeyWithPrivateKey(msg.encryptedAesKey, privateKey);
         const decryptedContent = CryptoService.decryptMessage(JSON.parse(msg.encryptedContent), aesKey);
 
@@ -163,5 +172,22 @@ exports.getMessagesWithDecryption = async (req, res, next) => {
     res.json(decrypted);
   } catch (err) {
     next(err);
+  }
+};
+
+exports.markMessagesAsRead = async (req, res) => {
+  try {
+    const userId = req.user.id;
+    const peerId = req.params.peerId;
+
+    await Message.updateMany(
+      { sender: peerId, recipient: userId, read: false },
+      { $set: { read: true } }
+    );
+
+    res.json({ message: 'Messages marked as read' });
+  } catch (err) {
+    console.error('Error marking messages as read:', err);
+    res.status(500).json({ error: 'Failed to mark messages as read' });
   }
 };

@@ -22,14 +22,6 @@ const Navbar = () => {
             <Button color="inherit" component={Link} to="/files">
               Files
             </Button>
-            <Button color="inherit" component={Link} to="/messages">
-              Messages
-            </Button>
-            <Button color="inherit" component={Link} to="/users">
-              Users
-            </Button>
-
-            {/* 🆕 Butoni për Chat */}
             <Button color="inherit" component={Link} to="/chat">
               Chat
             </Button>

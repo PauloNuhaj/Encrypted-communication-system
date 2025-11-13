@@ -5,9 +5,7 @@ import LoginPage from './pages/LoginPage';
 import RegisterPage from './pages/RegisterPage';
 import DashboardPage from './pages/DashboardPage';
 import FilesPage from './pages/FilesPage';
-import MessagesPage from './pages/MessagesPage';
-import UsersPage from './pages/UsersPage';
-import ChatPage from './pages/ChatPage'; // 🆕 import ChatPage
+import ChatPage from './pages/ChatPage'; 
 import PrivateRoute from './components/common/PrivateRoute';
 import { Box } from '@mui/material';
 
@@ -31,8 +29,6 @@ function App() {
                     <Route path="/" element={<DashboardPage />} />
                     <Route path="/dashboard" element={<DashboardPage />} />
                     <Route path="/files" element={<FilesPage />} />
-                    <Route path="/messages" element={<MessagesPage />} />
-                    <Route path="/users" element={<UsersPage />} />
                     <Route path="/chat" element={<ChatPage />} /> {/* 🆕 shtuar këtu */}
                   </Routes>
                 </Box>

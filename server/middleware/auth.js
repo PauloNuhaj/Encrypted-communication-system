@@ -3,7 +3,7 @@ const jwt = require('jsonwebtoken');
 module.exports = (req, res, next) => {
   // Marrim token-in nga header Authorization
   const token = req.header('Authorization')?.replace('Bearer ', '');
-
+  console.log('Auth middleware token:', token);
   if (!token) {
     return res.status(401).json({ error: 'No token, authorization denied' });
   }

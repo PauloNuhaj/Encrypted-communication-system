@@ -31,7 +31,7 @@ const LoginPage = () => {
         const jwk = await pemPrivateKeyToJwk(pemKey);
         const encrypted = await encryptPrivateKeyBlob(jwk, password);
         localStorage.setItem("encryptedPrivateKey", JSON.stringify(encrypted));
-        localStorage.setItem("privateKeyPassword", password);
+        sessionStorage.setItem("privateKeyPassword", password);
         localStorage.setItem("token", result.token);
         navigate("/dashboard");
       } catch (err) {

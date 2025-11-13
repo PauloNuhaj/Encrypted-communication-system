@@ -1,60 +1,46 @@
-// src/pages/DashboardPage.jsx
-import { useEffect, useState } from 'react';
-import { useAuth } from '../context/AuthContext';
-import { Box, Typography, Button, Card, CardContent } from '@mui/material';
-import { useNavigate } from 'react-router-dom';
+import React, { useEffect, useState } from "react";
+import api from "../utils/api";
+import { FaEnvelope, FaFileAlt, FaUsers } from "react-icons/fa";
+import "./Dashboard.css";
 
-const DashboardPage = () => {
-  const { user, logout } = useAuth();
-  const navigate = useNavigate();
-  const [stats] = useState({ messages: 0, files: 0, users: 0 });
+const Dashboard = () => {
+  const [stats, setStats] = useState({ messageCount: 0, fileCount: 0, userCount: 0 });
 
   useEffect(() => {
-    if (!user) navigate('/login');
-  }, [user, navigate]);
+    const fetchStats = async () => {
+      try {
+        const { data } = await api.get("/dashboard/stats");
+        setStats(data);
+      } catch (err) {
+        console.error("Error fetching dashboard stats:", err);
+      }
+    };
+    fetchStats();
+  }, []);
 
   return (
-    <Box p={3}>
-      <Box display="flex" justifyContent="space-between" mb={4}>
-        <Typography variant="h4">Dashboard</Typography>
-        <Button
-          variant="contained"
-          color="error"
-          onClick={() => { logout(); navigate('/login'); }}
-        >
-          Logout
-        </Button>
-      </Box>
-
-      {user && (
-        <Typography variant="h6" gutterBottom>
-          Welcome, {user.username} ({user.role})
-        </Typography>
-      )}
-
-      <Box display="flex" gap={2} flexWrap="wrap" mt={2}>
-        {[
-          { label: 'Messages', count: stats.messages, to: '/messages' },
-          { label: 'Files',    count: stats.files,    to: '/files'    },
-          { label: 'Users',    count: stats.users,    to: '/users'    },
-        ].map(({ label, count, to }) => (
-          <Card key={label} sx={{ flex: '1 1 calc(33% - 16px)', minWidth: 200 }}>
-            <CardContent>
-              <Typography variant="h5">{label}</Typography>
-              <Typography variant="h3">{count}</Typography>
-              <Button
-                variant="outlined"
-                sx={{ mt: 2 }}
-                onClick={() => navigate(to)}
-              >
-                View {label}
-              </Button>
-            </CardContent>
-          </Card>
-        ))}
-      </Box>
-    </Box>
+    <div className="dashboard-wrapper">
+      <h1>Dashboard</h1>
+      <p>Mirësevjen! 🛡️</p>
+      <div className="card-container">
+        <div className="stat-card">
+          <FaEnvelope className="icon" />
+          <h3>Mesazhe</h3>
+          <p>{stats.messageCount}</p>
+        </div>
+        <div className="stat-card">
+          <FaFileAlt className="icon" />
+          <h3>Skedarë</h3>
+          <p>{stats.fileCount}</p>
+        </div>
+        <div className="stat-card">
+          <FaUsers className="icon" />
+          <h3>Përdorues</h3>
+          <p>{stats.userCount}</p>
+        </div>
+      </div>
+    </div>
   );
 };
 
-export default DashboardPage;
+export default Dashboard;

@@ -13,7 +13,7 @@ api.interceptors.request.use(cfg => {
 });
 
 // on 401 redirect to login
-/*
+
 api.interceptors.response.use(
   res => res,
   err => {
@@ -25,6 +25,6 @@ api.interceptors.response.use(
     return Promise.reject(err);
   }
 );
-*/
+
 
 export default api;

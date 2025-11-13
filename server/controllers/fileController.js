@@ -1,160 +1,112 @@
-const fs = require('fs');
-const path = require('path');
+// controllers/fileController.js
+
 const File = require('../models/File');
-const User = require('../models/User');
-const CryptoService = require('../services/cryptoService');
-const logger = require('../utils/logger');
 
-const UPLOADS_DIR = process.env.UPLOADS_DIR || 'uploads';
+const uploadFile = async (req, res) => {
+  const { encryptedKey, iv, receiver } = req.body;
 
-// Ensure uploads directory exists
-if (!fs.existsSync(UPLOADS_DIR)) {
-  fs.mkdirSync(UPLOADS_DIR, { recursive: true });
-}
+  if (!req.file) return res.status(400).json({ error: 'No file uploaded' });
 
-exports.uploadFile = async (req, res, next) => {
+
+  console.log('Received file:', req.file);
+  console.log('Received body:', req.body);
+
+  const newFile = new File({
+    filename: req.file.filename,
+    originalname: req.file.originalname,
+    path: req.file.path,
+    uploader: req.user.id,
+    receiver,
+    encryptedKey,
+    iv,
+    uploadedAt: new Date()
+  });
+
+  await newFile.save();
+  res.status(201).json({ message: 'File uploaded successfully', fileId: newFile._id });
+};
+
+const getUserFiles = async (req, res) => {
+  // Merr skedarët e ngarkuar nga përdoruesi ku receiver është bosh (ose përdoruesi vete)
+  const files = await File.find({ uploader: req.user.id, receiver: { $exists: false } });
+  res.json(files);
+};
+
+const path = require('path');
+const fs = require('fs');
+
+const downloadFile = async (req, res) => {
   try {
-    if (!req.file) {
-      return res.status(400).json({ error: 'No file uploaded' });
+    const file = await File.findById(req.params.id);
+    if (!file) return res.status(404).json({ error: 'File not found' });
+
+    const filePath = path.join(__dirname, '..', file.path);
+
+    // Kontrollo nëse skedari ekziston në disk
+    if (!fs.existsSync(filePath)) {
+      return res.status(404).json({ error: 'File not found on disk' });
     }
 
-    const { recipientId, ttl } = req.body;
-    const senderId = req.user.id;
+    // Vendos header për emrin origjinal të skedarit për shkarkim
+    res.setHeader('Content-Disposition', `attachment; filename="${file.originalname}"`);
+    res.setHeader('Content-Type', 'application/octet-stream');
 
-    // Get recipient's public key
-    const recipient = await User.findById(recipientId);
-    if (!recipient) {
-      fs.unlinkSync(req.file.path);
-      return res.status(404).json({ error: 'Recipient not found' });
-    }
-
-    // Generate AES key and encrypt file
-    const aesKey = CryptoService.generateAesKey();
-    const fileData = fs.readFileSync(req.file.path);
-    const encryptedData = CryptoService.encryptMessage(fileData.toString('base64'), aesKey);
-
-    // Save encrypted file
-    const encryptedFileName = `${crypto.randomBytes(16).toString('hex')}.enc`;
-    const encryptedFilePath = path.join(UPLOADS_DIR, encryptedFileName);
-    fs.writeFileSync(encryptedFilePath, JSON.stringify(encryptedData));
-
-    // Encrypt AES key with recipient's public key
-    const encryptedAesKey = CryptoService.encryptAesKeyWithPublicKey(aesKey, recipient.publicKey);
-
-    // Create file record
-    const file = new File({
-      sender: senderId,
-      recipient: recipientId,
-      originalName: req.file.originalname,
-      encryptedName: encryptedFileName,
-      encryptedAesKey,
-      mimeType: req.file.mimetype,
-      size: req.file.size,
-      expiresAt: ttl ? new Date(Date.now() + ttl * 1000) : null
-    });
-
-    await file.save();
-    fs.unlinkSync(req.file.path); // Delete original file
-
-    logger.info(`File uploaded: ${file._id} by user ${senderId}`);
-    res.status(201).json({
-      message: 'File uploaded successfully',
-      fileId: file._id
-    });
+    // Dërgo skedarin stream në përgjigje
+    res.sendFile(filePath);
   } catch (err) {
-    next(err);
+    console.error('❌ Error in downloadFile:', err);
+    res.status(500).json({ error: 'Internal server error' });
   }
 };
 
-exports.downloadFile = async (req, res, next) => {
+const deleteFile = async (req, res) => {
   try {
-    const fileId = req.params.id;
-    const userId = req.user.id;
+    const file = await File.findById(req.params.id);
+    if (!file) return res.status(404).json({ error: 'File not found' });
 
-    const file = await File.findById(fileId);
-    if (!file) {
-      return res.status(404).json({ error: 'File not found' });
+    if (file.uploader.toString() !== req.user.id) {
+      return res.status(403).json({ error: 'Not authorized to delete this file' });
     }
 
-    if (file.recipient.toString() !== userId.toString() && file.sender.toString() !== userId.toString()) {
-      return res.status(403).json({ error: 'Unauthorized access' });
+    if (!file.path) {
+      console.warn('File path is missing for file id:', file._id);
+      // Mund të vazhdosh me fshirjen nga DB edhe pse skedari nuk ekziston në disk
+      await file.deleteOne();
+      return res.json({ message: 'File deleted from database but file path was missing' });
     }
 
-    // Get user's private key
-    const user = await User.findById(userId);
-    const privateKey = CryptoService.decryptPrivateKey(user.privateKey, req.body.password);
-    if (!privateKey) {
-      return res.status(401).json({ error: 'Invalid password' });
-    }
+    const filePath = path.join(__dirname, '..', file.path);
 
-    // Decrypt AES key
-    const aesKey = CryptoService.decryptAesKeyWithPrivateKey(file.encryptedAesKey, privateKey);
-
-    // Read and decrypt file
-    const encryptedFilePath = path.join(UPLOADS_DIR, file.encryptedName);
-    const encryptedData = JSON.parse(fs.readFileSync(encryptedFilePath, 'utf8'));
-    const decryptedBase64 = CryptoService.decryptMessage(encryptedData, aesKey);
-    const decryptedBuffer = Buffer.from(decryptedBase64, 'base64');
-
-    // Update file status if downloaded by recipient
-    if (file.recipient.toString() === userId.toString()) {
-      file.downloaded = true;
-      await file.save();
-    }
-
-    logger.info(`File downloaded: ${file._id} by user ${userId}`);
-    res.setHeader('Content-Type', file.mimeType);
-    res.setHeader('Content-Disposition', `attachment; filename="${file.originalName}"`);
-    res.send(decryptedBuffer);
-  } catch (err) {
-    next(err);
-  }
-};
-
-exports.getFiles = async (req, res, next) => {
-  try {
-    const userId = req.user.id;
-    
-    const files = await File.find({
-      $or: [
-        { sender: userId },
-        { recipient: userId }
-      ]
-    }).populate('sender recipient', 'username email');
-
-    res.json(files);
-  } catch (err) {
-    next(err);
-  }
-};
-
-exports.deleteFile = async (req, res, next) => {
-  try {
-    const fileId = req.params.id;
-    const userId = req.user.id;
-
-    const file = await File.findOne({
-      _id: fileId,
-      $or: [
-        { sender: userId },
-        { recipient: userId }
-      ]
+    fs.unlink(filePath, (err) => {
+      if (err) {
+        console.error('Failed to delete file from disk:', err);
+        // Mund të vazhdosh me fshirjen nga DB edhe nëse nuk fshihet nga disku
+      }
     });
 
-    if (!file) {
-      return res.status(404).json({ error: 'File not found or unauthorized' });
-    }
+    await file.deleteOne();
 
-    // Delete encrypted file from disk
-    const filePath = path.join(UPLOADS_DIR, file.encryptedName);
-    if (fs.existsSync(filePath)) {
-      fs.unlinkSync(filePath);
-    }
-
-    await File.deleteOne({ _id: fileId });
-    logger.info(`File deleted: ${file._id} by user ${userId}`);
     res.json({ message: 'File deleted successfully' });
   } catch (err) {
-    next(err);
+    console.error('Error deleting file:', err);
+    res.status(500).json({ error: 'Internal server error' });
   }
 };
+
+const getFileMetadata = async (req, res) => {
+  try {
+    const file = await File.findById(req.params.id);
+    if (!file) return res.status(404).json({ error: 'File not found' });
+
+    res.json({
+      encryptedKey: file.encryptedKey,
+      iv: file.iv,
+      originalname: file.originalname,
+      filePath: file.path
+    });
+  } catch (err) {
+    console.error('Error getting file metadata:', err);
+    res.status(500).json({ error: 'Internal server error' });
+  }
+};
+module.exports = { uploadFile, getUserFiles, downloadFile, deleteFile, getFileMetadata };
